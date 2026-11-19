@@ -331,13 +331,6 @@ export function renderLandscapeDetails(options: SpecialActorDetailsOptions): voi
         <strong>${escapeHtml(selection.label)}</strong>
         <span>terrain / landscape</span>
       </div>
-      <label class="detail-row">
-        <span>Name</span>
-        <input data-detail-name type="text" value="${escapeHtml(selection.label)}"
-          placeholder="Landscape" />
-      </label>
-      ${vectorRow("Location", "p", selection.position, 0.1, selection.locked)}
-      ${vectorRow("Rotation", "r", selection.rotation, 1, selection.locked || Boolean(worldTerrain))}
       <div class="detail-section" ${worldTerrain ? "data-world-terrain-splines" : ""}>
         <div class="detail-section-title">Landscape Mode</div>
         ${landscapeModeSelect(settings, lockedAttr, LANDSCAPE_EDIT_MODES)}
@@ -1024,13 +1017,6 @@ function renderWorldTerrainDetails(options: SpecialActorDetailsOptions, terrain:
         <strong>${escapeHtml(selection.label)}</strong>
         <span>terrain / landscape${singleTile ? "" : " (multi-tile)"}</span>
       </div>
-      <label class="detail-row">
-        <span>Name</span>
-        <input data-detail-name type="text" value="${escapeHtml(selection.label)}"
-          placeholder="Landscape" />
-      </label>
-      ${vectorRow("Location", "p", selection.position, 0.1, selection.locked)}
-      ${vectorRow("Rotation", "r", selection.rotation, 1, true)}
       <div class="detail-section" data-world-terrain-tools>
         <div class="detail-section-title">Landscape Mode</div>
         ${landscapeModeSelect(settings, lockedAttr, LANDSCAPE_EDIT_MODES)}

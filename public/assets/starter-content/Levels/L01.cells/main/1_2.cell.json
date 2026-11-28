@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "type": "worldCell",
+  "grid": "main",
+  "key": "1_2",
+  "instances": [
+    {
+      "assetId": "forest-rock-01",
+      "placements": [
+        {
+          "id": "rock-river-3",
+          "role": "prop.rock",
+          "position": [
+            142.853,
+            -2.148,
+            326.241
+          ],
+          "name": "rock-river-3",
+          "rotationYDeg": 130,
+          "scale": 1.98
+        }
+      ]
+    }
+  ]
+}

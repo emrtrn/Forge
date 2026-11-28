@@ -1,0 +1,319 @@
+{
+  "V1": {
+    "file_bytes": 7958864,
+    "triangles": 109476,
+    "nodes": 76,
+    "bounds_m": [
+      [
+        -1.4,
+        0.00024,
+        -3.9
+      ],
+      [
+        1.4,
+        2.65,
+        3.17
+      ]
+    ],
+    "width_excluding_mirrors_m": 2.45,
+    "wheels": {
+      "Wheel_FL": {
+        "pivot_m": [
+          1.025,
+          0.56,
+          2.1
+        ],
+        "width_m": 0.328,
+        "radius_m": 0.55976
+      },
+      "Wheel_FR": {
+        "pivot_m": [
+          -1.025,
+          0.56,
+          2.1
+        ],
+        "width_m": 0.328,
+        "radius_m": 0.55976
+      },
+      "Wheel_RL": {
+        "pivot_m": [
+          0.9,
+          0.56,
+          -2.1
+        ],
+        "width_m": 0.608,
+        "radius_m": 0.55976
+      },
+      "Wheel_RR": {
+        "pivot_m": [
+          -0.9,
+          0.56,
+          -2.1
+        ],
+        "width_m": 0.608,
+        "radius_m": 0.55976
+      }
+    },
+    "zero_uv_on_positive_area_triangles": 2820,
+    "normal_mapped_triangles": 71981,
+    "normal_mapped_primitives_without_tangents": 39,
+    "normal_max_length_error": 1.1920928955078125e-07,
+    "normal_tangent_max_abs_dot": 0.0,
+    "area_weighted_uv_stretch_p50_p95_p99": [
+      1.0,
+      1.241,
+      1.42
+    ],
+    "images": {
+      "M_Atlas_Exterior_Normal": {
+        "size": [
+          4096,
+          4096
+        ],
+        "encoding": "WEBP",
+        "sha256": "84937fec9deef8896e2b9f0623e7905ee6d158cbaa49f436ec9254cb3a4d7e31",
+        "normal_length_p01_p99": [
+          0.9843,
+          1.0004
+        ],
+        "negative_z_fraction": 1.1444091796875e-05
+      },
+      "M_Atlas_Exterior_Colour": {
+        "size": [
+          4096,
+          4096
+        ],
+        "encoding": "WEBP",
+        "sha256": "77558481d1735bea8a98ec45c04d652deb225b5bf6e99b34b1e56cb462874df3"
+      },
+      "M_Atlas_Exterior_Surface": {
+        "size": [
+          4096,
+          4096
+        ],
+        "encoding": "WEBP",
+        "sha256": "83eec0aeddcff76787bfc71cf73c04d13757913e476e0eff001322a68c4a9a23"
+      },
+      "M_Atlas_Cargo_Normal": {
+        "size": [
+          2048,
+          2048
+        ],
+        "encoding": "WEBP",
+        "sha256": "dd69ed7f7cb6aa3246c6023a6b53427721cb0bb773a304b97751913cbe20e9b1",
+        "normal_length_p01_p99": [
+          0.9315,
+          1.0065
+        ],
+        "negative_z_fraction": 0.0
+      },
+      "M_Atlas_Cargo_Colour": {
+        "size": [
+          2048,
+          2048
+        ],
+        "encoding": "WEBP",
+        "sha256": "290c7dae31393dfb44ca6dbf81a58e4aa59b08f1bb9a3c1d114bc3a747d389be"
+      },
+      "M_Atlas_Cargo_Surface": {
+        "size": [
+          2048,
+          2048
+        ],
+        "encoding": "WEBP",
+        "sha256": "a4e2cb13a60e398d44153d99f1ee1a01ad6a1ac4be3ba1e17007c3ee833ee063"
+      }
+    },
+    "sockets": {
+      "Socket_CameraAnchor": [
+        0.0,
+        3.2,
+        0.0
+      ],
+      "Socket_CargoAnchor": [
+        0.0,
+        1.25,
+        -2.0
+      ],
+      "Socket_DriverSeat": [
+        0.5,
+        1.55,
+        0.45
+      ]
+    }
+  },
+  "V2": {
+    "file_bytes": 30373860,
+    "triangles": 257596,
+    "nodes": 110,
+    "bounds_m": [
+      [
+        -1.4,
+        0.0,
+        -3.90087
+      ],
+      [
+        1.4,
+        2.65,
+        3.17
+      ]
+    ],
+    "width_excluding_mirrors_m": 2.448,
+    "wheels": {
+      "Wheel_FL": {
+        "pivot_m": [
+          1.025,
+          0.56,
+          2.1
+        ],
+        "width_m": 0.32264,
+        "radius_m": 0.56
+      },
+      "Wheel_FR": {
+        "pivot_m": [
+          -1.025,
+          0.56,
+          2.1
+        ],
+        "width_m": 0.32264,
+        "radius_m": 0.56
+      },
+      "Wheel_RL": {
+        "pivot_m": [
+          0.9,
+          0.56,
+          -2.1
+        ],
+        "width_m": 0.60276,
+        "radius_m": 0.56
+      },
+      "Wheel_RR": {
+        "pivot_m": [
+          -0.9,
+          0.56,
+          -2.1
+        ],
+        "width_m": 0.60276,
+        "radius_m": 0.56
+      }
+    },
+    "zero_uv_on_positive_area_triangles": 0,
+    "normal_mapped_triangles": 133076,
+    "normal_mapped_primitives_without_tangents": 0,
+    "normal_max_length_error": 1.1920928955078125e-07,
+    "normal_tangent_max_abs_dot": 9.999999747378752e-05,
+    "area_weighted_uv_stretch_p50_p95_p99": [
+      1.0,
+      1.183,
+      1.414
+    ],
+    "images": {
+      "Cargo_Normal": {
+        "size": [
+          2048,
+          2048
+        ],
+        "encoding": "WEBP",
+        "sha256": "0e6fcd88487b516e45a877e158d903d358667b3e70840f8fc8731742988cecd8",
+        "source_channels_identical": true,
+        "normal_length_p01_p99": [
+          0.9963,
+          1.0041
+        ],
+        "negative_z_fraction": 0.0
+      },
+      "Cargo_BaseColor": {
+        "size": [
+          2048,
+          2048
+        ],
+        "encoding": "WEBP",
+        "sha256": "3ccc9014d53c53ec2a38356e053d10557bdbc24084a3717cbc9e7e859ed88db2",
+        "source_channels_identical": true
+      },
+      "Cargo_MetalRough": {
+        "size": [
+          2048,
+          2048
+        ],
+        "encoding": "WEBP",
+        "sha256": "2738421e135a79a16b7f92554bf158f2955dd9999c4b57685193c1dfe446b6b2",
+        "source_channels_identical": true
+      },
+      "Exterior_Normal": {
+        "size": [
+          4096,
+          4096
+        ],
+        "encoding": "WEBP",
+        "sha256": "b32cb432c64b7e05a039d596e76ce81641e73ddc20a348015a0e6008502febad",
+        "source_channels_identical": true,
+        "normal_length_p01_p99": [
+          0.9996,
+          1.0023
+        ],
+        "negative_z_fraction": 0.0
+      },
+      "Exterior_BaseColor": {
+        "size": [
+          4096,
+          4096
+        ],
+        "encoding": "WEBP",
+        "sha256": "9ed0ef5d2b75c5be6052b9f4df2df33b6b9364c81f6aafd49371f723abaf218a",
+        "source_channels_identical": true
+      },
+      "Exterior_MetalRough": {
+        "size": [
+          4096,
+          4096
+        ],
+        "encoding": "WEBP",
+        "sha256": "e5be1ba4d40ac0f5f3ccc7039a82027189168cd16f1bda3283c79e56c096fa9f",
+        "source_channels_identical": true
+      }
+    },
+    "sockets": {
+      "Socket_CameraAnchor": [
+        0.0,
+        3.2,
+        0.0
+      ],
+      "Socket_CargoAnchor": [
+        0.0,
+        1.25,
+        -2.0
+      ],
+      "Socket_DriverSeat": [
+        0.5,
+        1.55,
+        0.45
+      ]
+    }
+  },
+  "missing_nodes": [],
+  "changed_parents": [],
+  "changed_world_transforms": [],
+  "v2_smooth_uv_seam_samples": {
+    "Hood": {
+      "samples": 218,
+      "p95_max_channel_difference_8bit": 5.0
+    },
+    "Fender_FL": {
+      "samples": 30,
+      "p95_max_channel_difference_8bit": 7.1
+    },
+    "Cabin_Shell": {
+      "samples": 138,
+      "p95_max_channel_difference_8bit": 5.0
+    },
+    "Wood_Side_Panel_L": {
+      "samples": 0,
+      "p95_max_channel_difference_8bit": null
+    },
+    "Tailgate": {
+      "samples": 0,
+      "p95_max_channel_difference_8bit": null
+    }
+  }
+}

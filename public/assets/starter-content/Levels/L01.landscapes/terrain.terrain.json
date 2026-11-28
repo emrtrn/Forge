@@ -1,0 +1,8665 @@
+{
+  "schema": 1,
+  "type": "worldTerrain",
+  "name": "L01",
+  "tileQuads": 128,
+  "spacing": 2,
+  "tilesX": 8,
+  "tilesZ": 8,
+  "origin": [
+    -1024,
+    0,
+    -1024
+  ],
+  "heightMin": -60,
+  "heightMax": 206,
+  "layers": [
+    {
+      "id": "meadow",
+      "name": "Meadow",
+      "color": "#6f9a4a",
+      "material": "lt-meadow",
+      "physicalMaterial": "default"
+    },
+    {
+      "id": "forest",
+      "name": "Forest Floor",
+      "color": "#3f4f2c",
+      "material": "starter-mat-grass",
+      "physicalMaterial": "default"
+    },
+    {
+      "id": "rock",
+      "name": "Rock",
+      "color": "#8b8a84",
+      "material": "lt-rock",
+      "physicalMaterial": "default"
+    },
+    {
+      "id": "dirt",
+      "name": "Dirt",
+      "color": "#8a6441",
+      "material": "lt-earth",
+      "physicalMaterial": "sand"
+    },
+    {
+      "id": "riverbed",
+      "name": "River Bed",
+      "color": "#6f6a5c",
+      "material": "m-gravel-material",
+      "physicalMaterial": "default"
+    },
+    {
+      "id": "asphalt",
+      "name": "Asphalt",
+      "color": "#3d3d3f",
+      "physicalMaterial": "stone"
+    },
+    {
+      "id": "layer-1",
+      "name": "Layer 7",
+      "color": "#55493b",
+      "material": "lt-snow",
+      "physicalMaterial": "snow"
+    }
+  ],
+  "tiles": [
+    {
+      "key": "0_0",
+      "minHeight": 36.78406524658203,
+      "maxHeight": 60.04063415527344
+    },
+    {
+      "key": "1_0",
+      "minHeight": 36.78406524658203,
+      "maxHeight": 86.76815795898438
+    },
+    {
+      "key": "2_0",
+      "minHeight": 2.324320077896118,
+      "maxHeight": 111.63037872314453
+    },
+    {
+      "key": "3_0",
+      "minHeight": -2.9485702514648438,
+      "maxHeight": 66.31167602539062
+    },
+    {
+      "key": "4_0",
+      "minHeight": -1.351265549659729,
+      "maxHeight": 57.80388259887695
+    },
+    {
+      "key": "5_0",
+      "minHeight": -0.603163480758667,
+      "maxHeight": 61.83295822143555
+    },
+    {
+      "key": "6_0",
+      "minHeight": -4.7915120124816895,
+      "maxHeight": 75.27702331542969
+    },
+    {
+      "key": "7_0",
+      "minHeight": 36.0997428894043,
+      "maxHeight": 112.47254180908203
+    },
+    {
+      "key": "0_1",
+      "minHeight": 33.03092956542969,
+      "maxHeight": 101.8759765625
+    },
+    {
+      "key": "1_1",
+      "minHeight": 23.730012893676758,
+      "maxHeight": 53.441322326660156
+    },
+    {
+      "key": "2_1",
+      "minHeight": 1.6110323667526245,
+      "maxHeight": 54.077598571777344
+    },
+    {
+      "key": "3_1",
+      "minHeight": -3.020693302154541,
+      "maxHeight": 15.666935920715332
+    },
+    {
+      "key": "4_1",
+      "minHeight": -1.4544486999511719,
+      "maxHeight": 93.81250762939453
+    },
+    {
+      "key": "5_1",
+      "minHeight": -0.44124847650527954,
+      "maxHeight": 122.37489318847656
+    },
+    {
+      "key": "6_1",
+      "minHeight": -4.7915120124816895,
+      "maxHeight": 80.80196380615234
+    },
+    {
+      "key": "7_1",
+      "minHeight": 36.14030456542969,
+      "maxHeight": 59.169673919677734
+    },
+    {
+      "key": "0_2",
+      "minHeight": 53.441322326660156,
+      "maxHeight": 111.87681579589844
+    },
+    {
+      "key": "1_2",
+      "minHeight": 12.164687156677246,
+      "maxHeight": 89.81563568115234
+    },
+    {
+      "key": "2_2",
+      "minHeight": -5.810594081878662,
+      "maxHeight": 23.730012893676758
+    },
+    {
+      "key": "3_2",
+      "minHeight": -1.079699993133545,
+      "maxHeight": 35.000648498535156
+    },
+    {
+      "key": "4_2",
+      "minHeight": 14.921771049499512,
+      "maxHeight": 92.7364273071289
+    },
+    {
+      "key": "5_2",
+      "minHeight": 41.87073516845703,
+      "maxHeight": 117.08827209472656
+    },
+    {
+      "key": "6_2",
+      "minHeight": 42.466426849365234,
+      "maxHeight": 92.43524932861328
+    },
+    {
+      "key": "7_2",
+      "minHeight": 38.927650451660156,
+      "maxHeight": 86.02651977539062
+    },
+    {
+      "key": "0_3",
+      "minHeight": 71.07566833496094,
+      "maxHeight": 113.21287536621094
+    },
+    {
+      "key": "1_3",
+      "minHeight": 23.603796005249023,
+      "maxHeight": 111.18067932128906
+    },
+    {
+      "key": "2_3",
+      "minHeight": -1.1352287530899048,
+      "maxHeight": 96.1551284790039
+    },
+    {
+      "key": "3_3",
+      "minHeight": -0.6099096536636353,
+      "maxHeight": 51.43169403076172
+    },
+    {
+      "key": "4_3",
+      "minHeight": -0.7230648994445801,
+      "maxHeight": 71.95286560058594
+    },
+    {
+      "key": "5_3",
+      "minHeight": -1.0484882593154907,
+      "maxHeight": 52.41267776489258
+    },
+    {
+      "key": "6_3",
+      "minHeight": -0.04095705598592758,
+      "maxHeight": 63.582279205322266
+    },
+    {
+      "key": "7_3",
+      "minHeight": 59.48686599731445,
+      "maxHeight": 119.80227661132812
+    },
+    {
+      "key": "0_4",
+      "minHeight": 69.41728973388672,
+      "maxHeight": 98.06124877929688
+    },
+    {
+      "key": "1_4",
+      "minHeight": 68.91637420654297,
+      "maxHeight": 119.07577514648438
+    },
+    {
+      "key": "2_4",
+      "minHeight": -0.1418839693069458,
+      "maxHeight": 108.2612533569336
+    },
+    {
+      "key": "3_4",
+      "minHeight": -1.537773847579956,
+      "maxHeight": 36.596797943115234
+    },
+    {
+      "key": "4_4",
+      "minHeight": -1.9620048999786377,
+      "maxHeight": 29.75816535949707
+    },
+    {
+      "key": "5_4",
+      "minHeight": -1.1197527647018433,
+      "maxHeight": 2.4888999462127686
+    },
+    {
+      "key": "6_4",
+      "minHeight": -1.9194272756576538,
+      "maxHeight": 69.93927001953125
+    },
+    {
+      "key": "7_4",
+      "minHeight": 51.56049728393555,
+      "maxHeight": 96.18639373779297
+    },
+    {
+      "key": "0_5",
+      "minHeight": 0.8233200907707214,
+      "maxHeight": 85.64527130126953
+    },
+    {
+      "key": "1_5",
+      "minHeight": 0.19710446894168854,
+      "maxHeight": 83.85396575927734
+    },
+    {
+      "key": "2_5",
+      "minHeight": -3.4528074264526367,
+      "maxHeight": 82.80905151367188
+    },
+    {
+      "key": "3_5",
+      "minHeight": -3.1675796508789062,
+      "maxHeight": 41.087947845458984
+    },
+    {
+      "key": "4_5",
+      "minHeight": -3.1675796508789062,
+      "maxHeight": 90.0243148803711
+    },
+    {
+      "key": "5_5",
+      "minHeight": -3.1675796508789062,
+      "maxHeight": 54.97049331665039
+    },
+    {
+      "key": "6_5",
+      "minHeight": -3.1675796508789062,
+      "maxHeight": 63.20309066772461
+    },
+    {
+      "key": "7_5",
+      "minHeight": 7.0220627784729,
+      "maxHeight": 114.31178283691406
+    },
+    {
+      "key": "0_6",
+      "minHeight": -1.2868449687957764,
+      "maxHeight": 69.12915802001953
+    },
+    {
+      "key": "1_6",
+      "minHeight": -1.9883346557617188,
+      "maxHeight": 5.197193622589111
+    },
+    {
+      "key": "2_6",
+      "minHeight": -3.7925736904144287,
+      "maxHeight": 69.07727813720703
+    },
+    {
+      "key": "3_6",
+      "minHeight": 20.945205688476562,
+      "maxHeight": 102.51661682128906
+    },
+    {
+      "key": "4_6",
+      "minHeight": 41.087947845458984,
+      "maxHeight": 111.16065979003906
+    },
+    {
+      "key": "5_6",
+      "minHeight": 36.01884078979492,
+      "maxHeight": 118.42935180664062
+    },
+    {
+      "key": "6_6",
+      "minHeight": 16.618562698364258,
+      "maxHeight": 124.19287872314453
+    },
+    {
+      "key": "7_6",
+      "minHeight": 30.550596237182617,
+      "maxHeight": 107.9869155883789
+    },
+    {
+      "key": "0_7",
+      "minHeight": -0.570286214351654,
+      "maxHeight": 78.70526123046875
+    },
+    {
+      "key": "1_7",
+      "minHeight": -3.7925736904144287,
+      "maxHeight": 7.273448944091797
+    },
+    {
+      "key": "2_7",
+      "minHeight": -3.7925736904144287,
+      "maxHeight": 96.73342895507812
+    },
+    {
+      "key": "3_7",
+      "minHeight": 51.91686248779297,
+      "maxHeight": 114.75318145751953
+    },
+    {
+      "key": "4_7",
+      "minHeight": 69.72046661376953,
+      "maxHeight": 107.28526306152344
+    },
+    {
+      "key": "5_7",
+      "minHeight": 66.66744232177734,
+      "maxHeight": 122.96768188476562
+    },
+    {
+      "key": "6_7",
+      "minHeight": 33.06341552734375,
+      "maxHeight": 124.36229705810547
+    },
+    {
+      "key": "7_7",
+      "minHeight": 27.705841064453125,
+      "maxHeight": 71.95550537109375
+    }
+  ],
+  "collision": true,
+  "splines": [
+    {
+      "id": "river-1",
+      "points": [
+        {
+          "id": "p0",
+          "position": [
+            704,
+            -1.968,
+            432
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p1",
+          "position": [
+            656,
+            -1.968,
+            384
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p2",
+          "position": [
+            608,
+            -1.968,
+            343.1
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p3",
+          "position": [
+            560,
+            -1.968,
+            328.9
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p4",
+          "position": [
+            512,
+            -1.968,
+            341.3
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p5",
+          "position": [
+            464,
+            -1.968,
+            368
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p6",
+          "position": [
+            416,
+            -1.968,
+            387.6
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p7",
+          "position": [
+            368,
+            -1.968,
+            396.4
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p8",
+          "position": [
+            320,
+            -1.968,
+            394.7
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p9",
+          "position": [
+            272,
+            -1.968,
+            382.2
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p10",
+          "position": [
+            224,
+            -1.968,
+            360.9
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p11",
+          "position": [
+            176,
+            -1.968,
+            330.7
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p12",
+          "position": [
+            128,
+            -1.968,
+            316.4
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p13",
+          "position": [
+            80,
+            -1.968,
+            327.1
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p14",
+          "position": [
+            32,
+            -1.968,
+            366.2
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p15",
+          "position": [
+            -16,
+            -1.968,
+            401.8
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p16",
+          "position": [
+            -64,
+            -1.968,
+            423.1
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p17",
+          "position": [
+            -112,
+            -1.968,
+            430.2
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p18",
+          "position": [
+            -160,
+            -1.968,
+            424.9
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p19",
+          "position": [
+            -208,
+            -1.968,
+            412.4
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p20",
+          "position": [
+            -256,
+            -1.968,
+            412.4
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p21",
+          "position": [
+            -304,
+            -1.968,
+            435.6
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p22",
+          "position": [
+            -352,
+            -1.968,
+            480
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p23",
+          "position": [
+            -396.4,
+            -2.253,
+            528
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p24",
+          "position": [
+            -416,
+            -2.593,
+            576
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p25",
+          "position": [
+            -416,
+            -2.593,
+            624
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p26",
+          "position": [
+            -398.2,
+            -2.593,
+            672
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p27",
+          "position": [
+            -391.1,
+            -2.593,
+            720
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p28",
+          "position": [
+            -391.1,
+            -2.593,
+            768
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p29",
+          "position": [
+            -403.6,
+            -2.593,
+            816
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p30",
+          "position": [
+            -424.9,
+            -2.593,
+            864
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p31",
+          "position": [
+            -456.9,
+            -2.593,
+            910.2
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p32",
+          "position": [
+            -497.8,
+            -2.593,
+            951.1
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p33",
+          "position": [
+            -544,
+            -2.593,
+            981.3
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p34",
+          "position": [
+            -592,
+            -2.593,
+            999.1
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p35",
+          "position": [
+            -640,
+            -2.593,
+            1010.3
+          ],
+          "width": 8,
+          "falloff": 2
+        },
+        {
+          "id": "p36",
+          "position": [
+            -688,
+            -2.593,
+            1022
+          ],
+          "width": 8,
+          "falloff": 2
+        }
+      ],
+      "segments": [
+        {
+          "id": "s0",
+          "startPointId": "p0",
+          "endPointId": "p1"
+        },
+        {
+          "id": "s1",
+          "startPointId": "p1",
+          "endPointId": "p2"
+        },
+        {
+          "id": "s2",
+          "startPointId": "p2",
+          "endPointId": "p3"
+        },
+        {
+          "id": "s3",
+          "startPointId": "p3",
+          "endPointId": "p4"
+        },
+        {
+          "id": "s4",
+          "startPointId": "p4",
+          "endPointId": "p5"
+        },
+        {
+          "id": "s5",
+          "startPointId": "p5",
+          "endPointId": "p6"
+        },
+        {
+          "id": "s6",
+          "startPointId": "p6",
+          "endPointId": "p7"
+        },
+        {
+          "id": "s7",
+          "startPointId": "p7",
+          "endPointId": "p8"
+        },
+        {
+          "id": "s8",
+          "startPointId": "p8",
+          "endPointId": "p9"
+        },
+        {
+          "id": "s9",
+          "startPointId": "p9",
+          "endPointId": "p10"
+        },
+        {
+          "id": "s10",
+          "startPointId": "p10",
+          "endPointId": "p11"
+        },
+        {
+          "id": "s11",
+          "startPointId": "p11",
+          "endPointId": "p12"
+        },
+        {
+          "id": "s12",
+          "startPointId": "p12",
+          "endPointId": "p13"
+        },
+        {
+          "id": "s13",
+          "startPointId": "p13",
+          "endPointId": "p14"
+        },
+        {
+          "id": "s14",
+          "startPointId": "p14",
+          "endPointId": "p15"
+        },
+        {
+          "id": "s15",
+          "startPointId": "p15",
+          "endPointId": "p16"
+        },
+        {
+          "id": "s16",
+          "startPointId": "p16",
+          "endPointId": "p17"
+        },
+        {
+          "id": "s17",
+          "startPointId": "p17",
+          "endPointId": "p18"
+        },
+        {
+          "id": "s18",
+          "startPointId": "p18",
+          "endPointId": "p19"
+        },
+        {
+          "id": "s19",
+          "startPointId": "p19",
+          "endPointId": "p20"
+        },
+        {
+          "id": "s20",
+          "startPointId": "p20",
+          "endPointId": "p21"
+        },
+        {
+          "id": "s21",
+          "startPointId": "p21",
+          "endPointId": "p22"
+        },
+        {
+          "id": "s22",
+          "startPointId": "p22",
+          "endPointId": "p23"
+        },
+        {
+          "id": "s23",
+          "startPointId": "p23",
+          "endPointId": "p24"
+        },
+        {
+          "id": "s24",
+          "startPointId": "p24",
+          "endPointId": "p25"
+        },
+        {
+          "id": "s25",
+          "startPointId": "p25",
+          "endPointId": "p26"
+        },
+        {
+          "id": "s26",
+          "startPointId": "p26",
+          "endPointId": "p27"
+        },
+        {
+          "id": "s27",
+          "startPointId": "p27",
+          "endPointId": "p28"
+        },
+        {
+          "id": "s28",
+          "startPointId": "p28",
+          "endPointId": "p29"
+        },
+        {
+          "id": "s29",
+          "startPointId": "p29",
+          "endPointId": "p30"
+        },
+        {
+          "id": "s30",
+          "startPointId": "p30",
+          "endPointId": "p31"
+        },
+        {
+          "id": "s31",
+          "startPointId": "p31",
+          "endPointId": "p32"
+        },
+        {
+          "id": "s32",
+          "startPointId": "p32",
+          "endPointId": "p33"
+        },
+        {
+          "id": "s33",
+          "startPointId": "p33",
+          "endPointId": "p34"
+        },
+        {
+          "id": "s34",
+          "startPointId": "p34",
+          "endPointId": "p35"
+        },
+        {
+          "id": "s35",
+          "startPointId": "p35",
+          "endPointId": "p36"
+        }
+      ],
+      "name": "River-1",
+      "smooth": true,
+      "coordinateSpace": "world"
+    },
+    {
+      "id": "wb-road-settlement-1-settlement-3",
+      "points": [
+        {
+          "id": "p0",
+          "position": [
+            350.9,
+            2.452,
+            118.7
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p1",
+          "position": [
+            341.129,
+            2.485,
+            120.631
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p2",
+          "position": [
+            331.358,
+            2.312,
+            122.563
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p3",
+          "position": [
+            321.587,
+            2.049,
+            124.494
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p4",
+          "position": [
+            311.817,
+            1.785,
+            126.425
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p5",
+          "position": [
+            302.046,
+            1.594,
+            128.356
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p6",
+          "position": [
+            292.275,
+            1.411,
+            130.287
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p7",
+          "position": [
+            282.504,
+            1.145,
+            132.219
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p8",
+          "position": [
+            272.733,
+            0.883,
+            134.15
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p9",
+          "position": [
+            262.962,
+            0.637,
+            136.081
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p10",
+          "position": [
+            253.192,
+            0.479,
+            138.012
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p11",
+          "position": [
+            243.421,
+            0.452,
+            139.944
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p12",
+          "position": [
+            233.65,
+            0.558,
+            141.875
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p13",
+          "position": [
+            223.879,
+            0.645,
+            143.806
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p14",
+          "position": [
+            214.108,
+            0.585,
+            145.738
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p15",
+          "position": [
+            204.337,
+            0.547,
+            147.669
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p16",
+          "position": [
+            194.567,
+            0.593,
+            149.6
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p17",
+          "position": [
+            184.796,
+            0.537,
+            151.531
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p18",
+          "position": [
+            175.025,
+            0.288,
+            153.463
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p19",
+          "position": [
+            165.254,
+            -0.038,
+            155.394
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p20",
+          "position": [
+            155.483,
+            -0.351,
+            157.325
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p21",
+          "position": [
+            145.712,
+            -0.654,
+            159.256
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p22",
+          "position": [
+            135.942,
+            -0.991,
+            161.188
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p23",
+          "position": [
+            126.171,
+            -1.369,
+            163.119
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p24",
+          "position": [
+            116.4,
+            -1.666,
+            165.05
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p25",
+          "position": [
+            106.629,
+            -1.808,
+            166.981
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p26",
+          "position": [
+            96.858,
+            -1.863,
+            168.912
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p27",
+          "position": [
+            87.087,
+            -1.882,
+            170.844
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p28",
+          "position": [
+            77.317,
+            -1.778,
+            172.775
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p29",
+          "position": [
+            67.546,
+            -1.544,
+            174.706
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p30",
+          "position": [
+            57.775,
+            -1.27,
+            176.637
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p31",
+          "position": [
+            48.004,
+            -1.209,
+            178.569
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p32",
+          "position": [
+            38.233,
+            -1.333,
+            180.5
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p33",
+          "position": [
+            28.462,
+            -1.467,
+            182.431
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p34",
+          "position": [
+            18.692,
+            -1.56,
+            184.363
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p35",
+          "position": [
+            8.921,
+            -1.436,
+            186.294
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p36",
+          "position": [
+            -0.85,
+            -1.222,
+            188.225
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p37",
+          "position": [
+            -10.621,
+            -0.977,
+            190.156
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p38",
+          "position": [
+            -20.392,
+            -0.762,
+            192.088
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p39",
+          "position": [
+            -30.163,
+            -0.714,
+            194.019
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p40",
+          "position": [
+            -39.933,
+            -0.721,
+            195.95
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p41",
+          "position": [
+            -49.704,
+            -0.678,
+            197.881
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p42",
+          "position": [
+            -59.475,
+            -0.578,
+            199.813
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p43",
+          "position": [
+            -69.246,
+            -0.547,
+            201.744
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p44",
+          "position": [
+            -79.017,
+            -0.612,
+            203.675
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p45",
+          "position": [
+            -88.788,
+            -0.742,
+            205.606
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p46",
+          "position": [
+            -98.558,
+            -0.868,
+            207.538
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p47",
+          "position": [
+            -108.329,
+            -0.991,
+            209.469
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p48",
+          "position": [
+            -118.1,
+            -1.047,
+            211.4
+          ],
+          "width": 4,
+          "falloff": 3
+        }
+      ],
+      "segments": [
+        {
+          "id": "s0",
+          "startPointId": "p0",
+          "endPointId": "p1",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s1",
+          "startPointId": "p1",
+          "endPointId": "p2",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s2",
+          "startPointId": "p2",
+          "endPointId": "p3",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s3",
+          "startPointId": "p3",
+          "endPointId": "p4",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s4",
+          "startPointId": "p4",
+          "endPointId": "p5",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s5",
+          "startPointId": "p5",
+          "endPointId": "p6",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s6",
+          "startPointId": "p6",
+          "endPointId": "p7",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s7",
+          "startPointId": "p7",
+          "endPointId": "p8",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s8",
+          "startPointId": "p8",
+          "endPointId": "p9",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s9",
+          "startPointId": "p9",
+          "endPointId": "p10",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s10",
+          "startPointId": "p10",
+          "endPointId": "p11",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s11",
+          "startPointId": "p11",
+          "endPointId": "p12",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s12",
+          "startPointId": "p12",
+          "endPointId": "p13",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s13",
+          "startPointId": "p13",
+          "endPointId": "p14",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s14",
+          "startPointId": "p14",
+          "endPointId": "p15",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s15",
+          "startPointId": "p15",
+          "endPointId": "p16",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s16",
+          "startPointId": "p16",
+          "endPointId": "p17",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s17",
+          "startPointId": "p17",
+          "endPointId": "p18",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s18",
+          "startPointId": "p18",
+          "endPointId": "p19",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s19",
+          "startPointId": "p19",
+          "endPointId": "p20",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s20",
+          "startPointId": "p20",
+          "endPointId": "p21",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s21",
+          "startPointId": "p21",
+          "endPointId": "p22",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s22",
+          "startPointId": "p22",
+          "endPointId": "p23",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s23",
+          "startPointId": "p23",
+          "endPointId": "p24",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s24",
+          "startPointId": "p24",
+          "endPointId": "p25",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s25",
+          "startPointId": "p25",
+          "endPointId": "p26",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s26",
+          "startPointId": "p26",
+          "endPointId": "p27",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s27",
+          "startPointId": "p27",
+          "endPointId": "p28",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s28",
+          "startPointId": "p28",
+          "endPointId": "p29",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s29",
+          "startPointId": "p29",
+          "endPointId": "p30",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s30",
+          "startPointId": "p30",
+          "endPointId": "p31",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s31",
+          "startPointId": "p31",
+          "endPointId": "p32",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s32",
+          "startPointId": "p32",
+          "endPointId": "p33",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s33",
+          "startPointId": "p33",
+          "endPointId": "p34",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s34",
+          "startPointId": "p34",
+          "endPointId": "p35",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s35",
+          "startPointId": "p35",
+          "endPointId": "p36",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s36",
+          "startPointId": "p36",
+          "endPointId": "p37",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s37",
+          "startPointId": "p37",
+          "endPointId": "p38",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s38",
+          "startPointId": "p38",
+          "endPointId": "p39",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s39",
+          "startPointId": "p39",
+          "endPointId": "p40",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s40",
+          "startPointId": "p40",
+          "endPointId": "p41",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s41",
+          "startPointId": "p41",
+          "endPointId": "p42",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s42",
+          "startPointId": "p42",
+          "endPointId": "p43",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s43",
+          "startPointId": "p43",
+          "endPointId": "p44",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s44",
+          "startPointId": "p44",
+          "endPointId": "p45",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s45",
+          "startPointId": "p45",
+          "endPointId": "p46",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s46",
+          "startPointId": "p46",
+          "endPointId": "p47",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s47",
+          "startPointId": "p47",
+          "endPointId": "p48",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        }
+      ],
+      "name": "settlement-1-settlement-3",
+      "smooth": true,
+      "coordinateSpace": "world"
+    },
+    {
+      "id": "wb-road-settlement-3-settlement-2",
+      "points": [
+        {
+          "id": "p0",
+          "position": [
+            -118.1,
+            -1.047,
+            211.4
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p1",
+          "position": [
+            -125.235,
+            -1.025,
+            218.238
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p2",
+          "position": [
+            -132.37,
+            -1.088,
+            225.075
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p3",
+          "position": [
+            -139.505,
+            -1.078,
+            231.913
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p4",
+          "position": [
+            -146.64,
+            -0.906,
+            238.751
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p5",
+          "position": [
+            -153.775,
+            -0.713,
+            245.588
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p6",
+          "position": [
+            -160.91,
+            -0.619,
+            252.426
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p7",
+          "position": [
+            -168.045,
+            -0.561,
+            259.264
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p8",
+          "position": [
+            -175.181,
+            -0.435,
+            266.101
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p9",
+          "position": [
+            -182.316,
+            -0.268,
+            272.939
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p10",
+          "position": [
+            -189.451,
+            -0.12,
+            279.777
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p11",
+          "position": [
+            -196.586,
+            0.036,
+            286.614
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p12",
+          "position": [
+            -203.721,
+            0.226,
+            293.452
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p13",
+          "position": [
+            -210.856,
+            0.376,
+            300.29
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p14",
+          "position": [
+            -217.991,
+            0.379,
+            307.127
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p15",
+          "position": [
+            -225.126,
+            0.317,
+            313.965
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p16",
+          "position": [
+            -232.261,
+            0.339,
+            320.803
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p17",
+          "position": [
+            -239.396,
+            0.457,
+            327.64
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p18",
+          "position": [
+            -246.531,
+            0.549,
+            334.478
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p19",
+          "position": [
+            -253.666,
+            0.599,
+            341.316
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p20",
+          "position": [
+            -260.801,
+            0.624,
+            348.153
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p21",
+          "position": [
+            -267.936,
+            0.62,
+            354.991
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p22",
+          "position": [
+            -275.071,
+            0.628,
+            361.829
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p23",
+          "position": [
+            -282.206,
+            0.639,
+            368.666
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p24",
+          "position": [
+            -289.342,
+            0.571,
+            375.504
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p25",
+          "position": [
+            -296.477,
+            0.451,
+            382.342
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p26",
+          "position": [
+            -303.612,
+            0.361,
+            389.179
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p27",
+          "position": [
+            -310.747,
+            0.308,
+            396.017
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p28",
+          "position": [
+            -317.882,
+            0.23,
+            402.855
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p29",
+          "position": [
+            -325.017,
+            0.183,
+            409.692
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p30",
+          "position": [
+            -332.152,
+            0.211,
+            416.53
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p31",
+          "position": [
+            -339.287,
+            0.195,
+            423.368
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p32",
+          "position": [
+            -346.422,
+            0.053,
+            430.205
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p33",
+          "position": [
+            -353.557,
+            -0.114,
+            437.043
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p34",
+          "position": [
+            -360.692,
+            -0.285,
+            443.881
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p35",
+          "position": [
+            -367.827,
+            -0.548,
+            450.718
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p36",
+          "position": [
+            -374.962,
+            -0.787,
+            457.556
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p37",
+          "position": [
+            -382.097,
+            -0.871,
+            464.394
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p38",
+          "position": [
+            -389.232,
+            -0.875,
+            471.231
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p39",
+          "position": [
+            -396.368,
+            -0.858,
+            478.069
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p40",
+          "position": [
+            -403.503,
+            -0.681,
+            484.906
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p41",
+          "position": [
+            -410.638,
+            -0.409,
+            491.744
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p42",
+          "position": [
+            -417.773,
+            -0.342,
+            498.582
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p43",
+          "position": [
+            -424.908,
+            -0.476,
+            505.419
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p44",
+          "position": [
+            -432.043,
+            -0.574,
+            512.257
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p45",
+          "position": [
+            -439.178,
+            -0.572,
+            519.095
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p46",
+          "position": [
+            -446.313,
+            -0.543,
+            525.932
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p47",
+          "position": [
+            -453.448,
+            -0.504,
+            532.77
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p48",
+          "position": [
+            -460.583,
+            -0.334,
+            539.608
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p49",
+          "position": [
+            -467.718,
+            -0.046,
+            546.445
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p50",
+          "position": [
+            -474.853,
+            0.281,
+            553.283
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p51",
+          "position": [
+            -481.988,
+            0.535,
+            560.121
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p52",
+          "position": [
+            -489.123,
+            0.67,
+            566.958
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p53",
+          "position": [
+            -496.258,
+            0.627,
+            573.796
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p54",
+          "position": [
+            -503.394,
+            0.45,
+            580.634
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p55",
+          "position": [
+            -510.529,
+            0.267,
+            587.471
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p56",
+          "position": [
+            -517.664,
+            0.141,
+            594.309
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p57",
+          "position": [
+            -524.799,
+            0.077,
+            601.147
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p58",
+          "position": [
+            -531.934,
+            0.061,
+            607.984
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p59",
+          "position": [
+            -539.069,
+            0.023,
+            614.822
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p60",
+          "position": [
+            -546.204,
+            -0.023,
+            621.66
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p61",
+          "position": [
+            -553.339,
+            -0.138,
+            628.497
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p62",
+          "position": [
+            -560.474,
+            -0.345,
+            635.335
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p63",
+          "position": [
+            -567.609,
+            -0.491,
+            642.173
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p64",
+          "position": [
+            -574.744,
+            -0.511,
+            649.01
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p65",
+          "position": [
+            -581.879,
+            -0.536,
+            655.848
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p66",
+          "position": [
+            -589.014,
+            -0.619,
+            662.686
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p67",
+          "position": [
+            -596.149,
+            -0.624,
+            669.523
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p68",
+          "position": [
+            -603.284,
+            -0.582,
+            676.361
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p69",
+          "position": [
+            -610.419,
+            -0.6,
+            683.199
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p70",
+          "position": [
+            -617.555,
+            -0.592,
+            690.036
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p71",
+          "position": [
+            -624.69,
+            -0.496,
+            696.874
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p72",
+          "position": [
+            -631.825,
+            -0.426,
+            703.712
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p73",
+          "position": [
+            -638.96,
+            -0.47,
+            710.549
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p74",
+          "position": [
+            -646.095,
+            -0.609,
+            717.387
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p75",
+          "position": [
+            -653.23,
+            -0.806,
+            724.225
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p76",
+          "position": [
+            -660.365,
+            -1.01,
+            731.062
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p77",
+          "position": [
+            -667.5,
+            -1.126,
+            737.9
+          ],
+          "width": 4,
+          "falloff": 3
+        }
+      ],
+      "segments": [
+        {
+          "id": "s0",
+          "startPointId": "p0",
+          "endPointId": "p1",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s1",
+          "startPointId": "p1",
+          "endPointId": "p2",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s2",
+          "startPointId": "p2",
+          "endPointId": "p3",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s3",
+          "startPointId": "p3",
+          "endPointId": "p4",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s4",
+          "startPointId": "p4",
+          "endPointId": "p5",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s5",
+          "startPointId": "p5",
+          "endPointId": "p6",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s6",
+          "startPointId": "p6",
+          "endPointId": "p7",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s7",
+          "startPointId": "p7",
+          "endPointId": "p8",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s8",
+          "startPointId": "p8",
+          "endPointId": "p9",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s9",
+          "startPointId": "p9",
+          "endPointId": "p10",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s10",
+          "startPointId": "p10",
+          "endPointId": "p11",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s11",
+          "startPointId": "p11",
+          "endPointId": "p12",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s12",
+          "startPointId": "p12",
+          "endPointId": "p13",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s13",
+          "startPointId": "p13",
+          "endPointId": "p14",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s14",
+          "startPointId": "p14",
+          "endPointId": "p15",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s15",
+          "startPointId": "p15",
+          "endPointId": "p16",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s16",
+          "startPointId": "p16",
+          "endPointId": "p17",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s17",
+          "startPointId": "p17",
+          "endPointId": "p18",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s18",
+          "startPointId": "p18",
+          "endPointId": "p19",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s19",
+          "startPointId": "p19",
+          "endPointId": "p20",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s20",
+          "startPointId": "p20",
+          "endPointId": "p21",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s21",
+          "startPointId": "p21",
+          "endPointId": "p22",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s22",
+          "startPointId": "p22",
+          "endPointId": "p23",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s23",
+          "startPointId": "p23",
+          "endPointId": "p24",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s24",
+          "startPointId": "p24",
+          "endPointId": "p25",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s25",
+          "startPointId": "p25",
+          "endPointId": "p26",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s26",
+          "startPointId": "p26",
+          "endPointId": "p27",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s27",
+          "startPointId": "p27",
+          "endPointId": "p28",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s28",
+          "startPointId": "p28",
+          "endPointId": "p29",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s29",
+          "startPointId": "p29",
+          "endPointId": "p30",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s30",
+          "startPointId": "p30",
+          "endPointId": "p31",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s31",
+          "startPointId": "p31",
+          "endPointId": "p32",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s32",
+          "startPointId": "p32",
+          "endPointId": "p33",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s33",
+          "startPointId": "p33",
+          "endPointId": "p34",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s34",
+          "startPointId": "p34",
+          "endPointId": "p35",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s35",
+          "startPointId": "p35",
+          "endPointId": "p36",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s36",
+          "startPointId": "p36",
+          "endPointId": "p37",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s37",
+          "startPointId": "p37",
+          "endPointId": "p38",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s38",
+          "startPointId": "p38",
+          "endPointId": "p39",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s39",
+          "startPointId": "p39",
+          "endPointId": "p40",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s40",
+          "startPointId": "p40",
+          "endPointId": "p41",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s41",
+          "startPointId": "p41",
+          "endPointId": "p42",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s42",
+          "startPointId": "p42",
+          "endPointId": "p43",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s43",
+          "startPointId": "p43",
+          "endPointId": "p44",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s44",
+          "startPointId": "p44",
+          "endPointId": "p45",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s45",
+          "startPointId": "p45",
+          "endPointId": "p46",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s46",
+          "startPointId": "p46",
+          "endPointId": "p47",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s47",
+          "startPointId": "p47",
+          "endPointId": "p48",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s48",
+          "startPointId": "p48",
+          "endPointId": "p49",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s49",
+          "startPointId": "p49",
+          "endPointId": "p50",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s50",
+          "startPointId": "p50",
+          "endPointId": "p51",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s51",
+          "startPointId": "p51",
+          "endPointId": "p52",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s52",
+          "startPointId": "p52",
+          "endPointId": "p53",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s53",
+          "startPointId": "p53",
+          "endPointId": "p54",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s54",
+          "startPointId": "p54",
+          "endPointId": "p55",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s55",
+          "startPointId": "p55",
+          "endPointId": "p56",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s56",
+          "startPointId": "p56",
+          "endPointId": "p57",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s57",
+          "startPointId": "p57",
+          "endPointId": "p58",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s58",
+          "startPointId": "p58",
+          "endPointId": "p59",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s59",
+          "startPointId": "p59",
+          "endPointId": "p60",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s60",
+          "startPointId": "p60",
+          "endPointId": "p61",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s61",
+          "startPointId": "p61",
+          "endPointId": "p62",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s62",
+          "startPointId": "p62",
+          "endPointId": "p63",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s63",
+          "startPointId": "p63",
+          "endPointId": "p64",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s64",
+          "startPointId": "p64",
+          "endPointId": "p65",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s65",
+          "startPointId": "p65",
+          "endPointId": "p66",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s66",
+          "startPointId": "p66",
+          "endPointId": "p67",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s67",
+          "startPointId": "p67",
+          "endPointId": "p68",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s68",
+          "startPointId": "p68",
+          "endPointId": "p69",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s69",
+          "startPointId": "p69",
+          "endPointId": "p70",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s70",
+          "startPointId": "p70",
+          "endPointId": "p71",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s71",
+          "startPointId": "p71",
+          "endPointId": "p72",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s72",
+          "startPointId": "p72",
+          "endPointId": "p73",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s73",
+          "startPointId": "p73",
+          "endPointId": "p74",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s74",
+          "startPointId": "p74",
+          "endPointId": "p75",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s75",
+          "startPointId": "p75",
+          "endPointId": "p76",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s76",
+          "startPointId": "p76",
+          "endPointId": "p77",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        }
+      ],
+      "name": "settlement-3-settlement-2",
+      "smooth": true,
+      "coordinateSpace": "world"
+    },
+    {
+      "id": "wb-road-settlement-3-settlement-4",
+      "points": [
+        {
+          "id": "p0",
+          "position": [
+            -118.055,
+            -1.045,
+            209.352
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p1",
+          "position": [
+            -117.88,
+            -1.164,
+            201.457
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p2",
+          "position": [
+            -117.66,
+            -1.243,
+            191.514
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p3",
+          "position": [
+            -117.44,
+            -1.193,
+            181.571
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p4",
+          "position": [
+            -117.22,
+            -1.111,
+            171.627
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p5",
+          "position": [
+            -117,
+            -1.048,
+            161.684
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p6",
+          "position": [
+            -116.78,
+            -0.888,
+            151.741
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p7",
+          "position": [
+            -116.56,
+            -0.604,
+            141.798
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p8",
+          "position": [
+            -116.34,
+            -0.396,
+            131.855
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p9",
+          "position": [
+            -116.12,
+            -0.396,
+            121.912
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p10",
+          "position": [
+            -115.9,
+            -0.408,
+            111.968
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p11",
+          "position": [
+            -115.68,
+            -0.319,
+            102.025
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p12",
+          "position": [
+            -115.46,
+            -0.251,
+            92.082
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p13",
+          "position": [
+            -115.24,
+            -0.136,
+            82.139
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p14",
+          "position": [
+            -115.02,
+            0.099,
+            72.196
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p15",
+          "position": [
+            -114.8,
+            0.369,
+            62.253
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p16",
+          "position": [
+            -114.58,
+            0.556,
+            52.309
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p17",
+          "position": [
+            -114.36,
+            0.543,
+            42.366
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p18",
+          "position": [
+            -114.14,
+            0.46,
+            32.423
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p19",
+          "position": [
+            -113.92,
+            0.364,
+            22.48
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p20",
+          "position": [
+            -113.7,
+            0.317,
+            12.537
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p21",
+          "position": [
+            -113.48,
+            0.252,
+            2.594
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p22",
+          "position": [
+            -113.26,
+            0.171,
+            -7.349
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p23",
+          "position": [
+            -113.04,
+            0.21,
+            -17.293
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p24",
+          "position": [
+            -112.82,
+            0.198,
+            -27.236
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p25",
+          "position": [
+            -112.6,
+            0.036,
+            -37.179
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p26",
+          "position": [
+            -112.38,
+            -0.144,
+            -47.122
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p27",
+          "position": [
+            -112.16,
+            -0.22,
+            -57.065
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p28",
+          "position": [
+            -111.94,
+            -0.208,
+            -67.008
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p29",
+          "position": [
+            -111.72,
+            -0.222,
+            -76.952
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p30",
+          "position": [
+            -111.5,
+            -0.283,
+            -86.895
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p31",
+          "position": [
+            -111.28,
+            -0.26,
+            -96.838
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p32",
+          "position": [
+            -111.06,
+            -0.106,
+            -106.781
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p33",
+          "position": [
+            -110.84,
+            0.055,
+            -116.724
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p34",
+          "position": [
+            -110.62,
+            0.087,
+            -126.667
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p35",
+          "position": [
+            -110.4,
+            0.054,
+            -136.611
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p36",
+          "position": [
+            -110.18,
+            0.095,
+            -146.554
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p37",
+          "position": [
+            -109.96,
+            0.201,
+            -156.497
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p38",
+          "position": [
+            -109.74,
+            0.242,
+            -166.44
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p39",
+          "position": [
+            -109.52,
+            0.152,
+            -176.383
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p40",
+          "position": [
+            -109.3,
+            0.073,
+            -186.326
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p41",
+          "position": [
+            -109.08,
+            0.14,
+            -196.269
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p42",
+          "position": [
+            -108.86,
+            0.232,
+            -206.213
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p43",
+          "position": [
+            -108.64,
+            0.18,
+            -216.156
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p44",
+          "position": [
+            -108.42,
+            0.065,
+            -226.099
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p45",
+          "position": [
+            -108.2,
+            -0.009,
+            -236.042
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p46",
+          "position": [
+            -107.98,
+            -0.072,
+            -245.985
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p47",
+          "position": [
+            -107.76,
+            -0.251,
+            -255.928
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p48",
+          "position": [
+            -107.54,
+            -0.435,
+            -265.872
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p49",
+          "position": [
+            -107.32,
+            -0.662,
+            -275.815
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p50",
+          "position": [
+            -107.1,
+            -0.871,
+            -285.758
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p51",
+          "position": [
+            -106.88,
+            -1.006,
+            -295.701
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p52",
+          "position": [
+            -106.66,
+            -1.035,
+            -305.644
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p53",
+          "position": [
+            -106.44,
+            -0.839,
+            -315.587
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p54",
+          "position": [
+            -106.22,
+            -0.53,
+            -325.531
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p55",
+          "position": [
+            -106,
+            -0.227,
+            -335.474
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p56",
+          "position": [
+            -105.78,
+            0.056,
+            -345.417
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p57",
+          "position": [
+            -105.56,
+            0.394,
+            -355.36
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p58",
+          "position": [
+            -105.34,
+            0.728,
+            -365.303
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p59",
+          "position": [
+            -105.12,
+            0.944,
+            -375.246
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p60",
+          "position": [
+            -104.9,
+            1.008,
+            -385.189
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p61",
+          "position": [
+            -104.68,
+            1.047,
+            -395.133
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p62",
+          "position": [
+            -104.46,
+            1.069,
+            -405.076
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p63",
+          "position": [
+            -104.24,
+            1.012,
+            -415.019
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p64",
+          "position": [
+            -104.02,
+            0.865,
+            -424.962
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p65",
+          "position": [
+            -103.8,
+            0.744,
+            -434.905
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p66",
+          "position": [
+            -103.58,
+            0.691,
+            -444.848
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p67",
+          "position": [
+            -103.36,
+            0.801,
+            -454.792
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p68",
+          "position": [
+            -103.14,
+            0.964,
+            -464.735
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p69",
+          "position": [
+            -102.92,
+            1.091,
+            -474.678
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p70",
+          "position": [
+            -102.7,
+            1.143,
+            -484.621
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p71",
+          "position": [
+            -102.48,
+            1.169,
+            -494.564
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p72",
+          "position": [
+            -102.26,
+            1.188,
+            -504.507
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p73",
+          "position": [
+            -102.04,
+            1.221,
+            -514.451
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p74",
+          "position": [
+            -101.82,
+            1.27,
+            -524.394
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p75",
+          "position": [
+            -101.6,
+            1.282,
+            -534.337
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p76",
+          "position": [
+            -101.38,
+            1.297,
+            -544.28
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p77",
+          "position": [
+            -101.16,
+            1.346,
+            -554.223
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p78",
+          "position": [
+            -100.94,
+            1.278,
+            -564.166
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p79",
+          "position": [
+            -100.72,
+            1.019,
+            -574.109
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p80",
+          "position": [
+            -100.5,
+            0.659,
+            -584.053
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p81",
+          "position": [
+            -100.28,
+            0.371,
+            -593.996
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p82",
+          "position": [
+            -100.06,
+            0.289,
+            -603.939
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p83",
+          "position": [
+            -99.84,
+            0.27,
+            -613.882
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p84",
+          "position": [
+            -99.62,
+            0.21,
+            -623.825
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p85",
+          "position": [
+            -99.4,
+            0.107,
+            -633.768
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p86",
+          "position": [
+            -99.18,
+            -0.04,
+            -643.712
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p87",
+          "position": [
+            -98.96,
+            -0.33,
+            -653.655
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p88",
+          "position": [
+            -98.74,
+            -0.809,
+            -663.598
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p89",
+          "position": [
+            -98.52,
+            -1.253,
+            -673.541
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p90",
+          "position": [
+            -98.3,
+            -1.504,
+            -683.484
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p91",
+          "position": [
+            -98.08,
+            -1.758,
+            -693.427
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p92",
+          "position": [
+            -97.86,
+            -2.085,
+            -703.371
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p93",
+          "position": [
+            -97.64,
+            -2.301,
+            -713.314
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p94",
+          "position": [
+            -97.42,
+            -2.387,
+            -723.257
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p95",
+          "position": [
+            -97.2,
+            -2.496,
+            -733.2
+          ],
+          "width": 4,
+          "falloff": 3
+        }
+      ],
+      "segments": [
+        {
+          "id": "s0",
+          "startPointId": "p0",
+          "endPointId": "p1",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s1",
+          "startPointId": "p1",
+          "endPointId": "p2",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s2",
+          "startPointId": "p2",
+          "endPointId": "p3",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s3",
+          "startPointId": "p3",
+          "endPointId": "p4",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s4",
+          "startPointId": "p4",
+          "endPointId": "p5",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s5",
+          "startPointId": "p5",
+          "endPointId": "p6",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s6",
+          "startPointId": "p6",
+          "endPointId": "p7",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s7",
+          "startPointId": "p7",
+          "endPointId": "p8",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s8",
+          "startPointId": "p8",
+          "endPointId": "p9",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s9",
+          "startPointId": "p9",
+          "endPointId": "p10",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s10",
+          "startPointId": "p10",
+          "endPointId": "p11",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s11",
+          "startPointId": "p11",
+          "endPointId": "p12",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s12",
+          "startPointId": "p12",
+          "endPointId": "p13",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s13",
+          "startPointId": "p13",
+          "endPointId": "p14",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s14",
+          "startPointId": "p14",
+          "endPointId": "p15",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s15",
+          "startPointId": "p15",
+          "endPointId": "p16",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s16",
+          "startPointId": "p16",
+          "endPointId": "p17",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s17",
+          "startPointId": "p17",
+          "endPointId": "p18",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s18",
+          "startPointId": "p18",
+          "endPointId": "p19",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s19",
+          "startPointId": "p19",
+          "endPointId": "p20",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s20",
+          "startPointId": "p20",
+          "endPointId": "p21",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s21",
+          "startPointId": "p21",
+          "endPointId": "p22",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s22",
+          "startPointId": "p22",
+          "endPointId": "p23",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s23",
+          "startPointId": "p23",
+          "endPointId": "p24",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s24",
+          "startPointId": "p24",
+          "endPointId": "p25",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s25",
+          "startPointId": "p25",
+          "endPointId": "p26",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s26",
+          "startPointId": "p26",
+          "endPointId": "p27",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s27",
+          "startPointId": "p27",
+          "endPointId": "p28",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s28",
+          "startPointId": "p28",
+          "endPointId": "p29",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s29",
+          "startPointId": "p29",
+          "endPointId": "p30",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s30",
+          "startPointId": "p30",
+          "endPointId": "p31",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s31",
+          "startPointId": "p31",
+          "endPointId": "p32",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s32",
+          "startPointId": "p32",
+          "endPointId": "p33",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s33",
+          "startPointId": "p33",
+          "endPointId": "p34",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s34",
+          "startPointId": "p34",
+          "endPointId": "p35",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s35",
+          "startPointId": "p35",
+          "endPointId": "p36",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s36",
+          "startPointId": "p36",
+          "endPointId": "p37",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s37",
+          "startPointId": "p37",
+          "endPointId": "p38",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s38",
+          "startPointId": "p38",
+          "endPointId": "p39",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s39",
+          "startPointId": "p39",
+          "endPointId": "p40",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s40",
+          "startPointId": "p40",
+          "endPointId": "p41",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s41",
+          "startPointId": "p41",
+          "endPointId": "p42",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s42",
+          "startPointId": "p42",
+          "endPointId": "p43",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s43",
+          "startPointId": "p43",
+          "endPointId": "p44",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s44",
+          "startPointId": "p44",
+          "endPointId": "p45",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s45",
+          "startPointId": "p45",
+          "endPointId": "p46",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s46",
+          "startPointId": "p46",
+          "endPointId": "p47",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s47",
+          "startPointId": "p47",
+          "endPointId": "p48",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s48",
+          "startPointId": "p48",
+          "endPointId": "p49",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s49",
+          "startPointId": "p49",
+          "endPointId": "p50",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s50",
+          "startPointId": "p50",
+          "endPointId": "p51",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s51",
+          "startPointId": "p51",
+          "endPointId": "p52",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s52",
+          "startPointId": "p52",
+          "endPointId": "p53",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s53",
+          "startPointId": "p53",
+          "endPointId": "p54",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s54",
+          "startPointId": "p54",
+          "endPointId": "p55",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s55",
+          "startPointId": "p55",
+          "endPointId": "p56",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s56",
+          "startPointId": "p56",
+          "endPointId": "p57",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s57",
+          "startPointId": "p57",
+          "endPointId": "p58",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s58",
+          "startPointId": "p58",
+          "endPointId": "p59",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s59",
+          "startPointId": "p59",
+          "endPointId": "p60",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s60",
+          "startPointId": "p60",
+          "endPointId": "p61",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s61",
+          "startPointId": "p61",
+          "endPointId": "p62",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s62",
+          "startPointId": "p62",
+          "endPointId": "p63",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s63",
+          "startPointId": "p63",
+          "endPointId": "p64",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s64",
+          "startPointId": "p64",
+          "endPointId": "p65",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s65",
+          "startPointId": "p65",
+          "endPointId": "p66",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s66",
+          "startPointId": "p66",
+          "endPointId": "p67",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s67",
+          "startPointId": "p67",
+          "endPointId": "p68",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s68",
+          "startPointId": "p68",
+          "endPointId": "p69",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s69",
+          "startPointId": "p69",
+          "endPointId": "p70",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s70",
+          "startPointId": "p70",
+          "endPointId": "p71",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s71",
+          "startPointId": "p71",
+          "endPointId": "p72",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s72",
+          "startPointId": "p72",
+          "endPointId": "p73",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s73",
+          "startPointId": "p73",
+          "endPointId": "p74",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s74",
+          "startPointId": "p74",
+          "endPointId": "p75",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s75",
+          "startPointId": "p75",
+          "endPointId": "p76",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s76",
+          "startPointId": "p76",
+          "endPointId": "p77",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s77",
+          "startPointId": "p77",
+          "endPointId": "p78",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s78",
+          "startPointId": "p78",
+          "endPointId": "p79",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s79",
+          "startPointId": "p79",
+          "endPointId": "p80",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s80",
+          "startPointId": "p80",
+          "endPointId": "p81",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s81",
+          "startPointId": "p81",
+          "endPointId": "p82",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s82",
+          "startPointId": "p82",
+          "endPointId": "p83",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s83",
+          "startPointId": "p83",
+          "endPointId": "p84",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s84",
+          "startPointId": "p84",
+          "endPointId": "p85",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s85",
+          "startPointId": "p85",
+          "endPointId": "p86",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s86",
+          "startPointId": "p86",
+          "endPointId": "p87",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s87",
+          "startPointId": "p87",
+          "endPointId": "p88",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s88",
+          "startPointId": "p88",
+          "endPointId": "p89",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s89",
+          "startPointId": "p89",
+          "endPointId": "p90",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s90",
+          "startPointId": "p90",
+          "endPointId": "p91",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s91",
+          "startPointId": "p91",
+          "endPointId": "p92",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s92",
+          "startPointId": "p92",
+          "endPointId": "p93",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s93",
+          "startPointId": "p93",
+          "endPointId": "p94",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s94",
+          "startPointId": "p94",
+          "endPointId": "p95",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        }
+      ],
+      "name": "settlement-3-settlement-4",
+      "smooth": true,
+      "coordinateSpace": "world"
+    },
+    {
+      "id": "wb-street-settlement-1-1",
+      "points": [
+        {
+          "id": "p0",
+          "position": [
+            288.708,
+            1.349,
+            128.954
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p1",
+          "position": [
+            287.353,
+            1.365,
+            121.069
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p2",
+          "position": [
+            286.097,
+            1.298,
+            113.168
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p3",
+          "position": [
+            284.72,
+            1.215,
+            105.288
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p4",
+          "position": [
+            283.351,
+            1.122,
+            97.406
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p5",
+          "position": [
+            282.598,
+            1.049,
+            89.441
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p6",
+          "position": [
+            280.918,
+            0.939,
+            81.62
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p7",
+          "position": [
+            279.413,
+            0.759,
+            73.763
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p8",
+          "position": [
+            277.185,
+            0.546,
+            66.079
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p9",
+          "position": [
+            275.174,
+            0.342,
+            58.336
+          ],
+          "width": 4,
+          "falloff": 3
+        }
+      ],
+      "segments": [
+        {
+          "id": "s0",
+          "startPointId": "p0",
+          "endPointId": "p1",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s1",
+          "startPointId": "p1",
+          "endPointId": "p2",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s2",
+          "startPointId": "p2",
+          "endPointId": "p3",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s3",
+          "startPointId": "p3",
+          "endPointId": "p4",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s4",
+          "startPointId": "p4",
+          "endPointId": "p5",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s5",
+          "startPointId": "p5",
+          "endPointId": "p6",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s6",
+          "startPointId": "p6",
+          "endPointId": "p7",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s7",
+          "startPointId": "p7",
+          "endPointId": "p8",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s8",
+          "startPointId": "p8",
+          "endPointId": "p9",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        }
+      ],
+      "name": "wb-street-settlement-1-1",
+      "smooth": true,
+      "coordinateSpace": "world"
+    },
+    {
+      "id": "wb-street-settlement-2-1",
+      "points": [
+        {
+          "id": "p0",
+          "position": [
+            -662.543,
+            -1.059,
+            735.92
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p1",
+          "position": [
+            -657.095,
+            -0.936,
+            741.778
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p2",
+          "position": [
+            -652.079,
+            -0.795,
+            748.01
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p3",
+          "position": [
+            -647.953,
+            -0.617,
+            754.864
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p4",
+          "position": [
+            -643.834,
+            -0.42,
+            761.722
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p5",
+          "position": [
+            -640.208,
+            -0.255,
+            768.853
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p6",
+          "position": [
+            -637.423,
+            -0.219,
+            776.353
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p7",
+          "position": [
+            -635.496,
+            -0.284,
+            784.117
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p8",
+          "position": [
+            -633.779,
+            -0.352,
+            791.931
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p9",
+          "position": [
+            -631.213,
+            -0.441,
+            799.508
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p10",
+          "position": [
+            -628.35,
+            -0.469,
+            806.978
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p11",
+          "position": [
+            -624.751,
+            -0.457,
+            814.123
+          ],
+          "width": 4,
+          "falloff": 3
+        }
+      ],
+      "segments": [
+        {
+          "id": "s0",
+          "startPointId": "p0",
+          "endPointId": "p1",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s1",
+          "startPointId": "p1",
+          "endPointId": "p2",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s2",
+          "startPointId": "p2",
+          "endPointId": "p3",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s3",
+          "startPointId": "p3",
+          "endPointId": "p4",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s4",
+          "startPointId": "p4",
+          "endPointId": "p5",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s5",
+          "startPointId": "p5",
+          "endPointId": "p6",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s6",
+          "startPointId": "p6",
+          "endPointId": "p7",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s7",
+          "startPointId": "p7",
+          "endPointId": "p8",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s8",
+          "startPointId": "p8",
+          "endPointId": "p9",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s9",
+          "startPointId": "p9",
+          "endPointId": "p10",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s10",
+          "startPointId": "p10",
+          "endPointId": "p11",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        }
+      ],
+      "name": "wb-street-settlement-2-1",
+      "smooth": true,
+      "coordinateSpace": "world"
+    },
+    {
+      "id": "wb-street-settlement-2-2",
+      "points": [
+        {
+          "id": "p0",
+          "position": [
+            -632.04,
+            -0.379,
+            790.525
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p1",
+          "position": [
+            -624.477,
+            -0.542,
+            787.918
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p2",
+          "position": [
+            -616.63,
+            -0.659,
+            786.36
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p3",
+          "position": [
+            -608.687,
+            -0.664,
+            785.406
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p4",
+          "position": [
+            -600.689,
+            -0.59,
+            785.224
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p5",
+          "position": [
+            -592.717,
+            -0.508,
+            784.563
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p6",
+          "position": [
+            -584.785,
+            -0.519,
+            783.519
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p7",
+          "position": [
+            -576.805,
+            -0.57,
+            782.956
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p8",
+          "position": [
+            -568.875,
+            -0.617,
+            781.896
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p9",
+          "position": [
+            -560.968,
+            -0.706,
+            780.685
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p10",
+          "position": [
+            -552.997,
+            -0.762,
+            779.996
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p11",
+          "position": [
+            -544.999,
+            -0.745,
+            779.857
+          ],
+          "width": 4,
+          "falloff": 3
+        }
+      ],
+      "segments": [
+        {
+          "id": "s0",
+          "startPointId": "p0",
+          "endPointId": "p1",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s1",
+          "startPointId": "p1",
+          "endPointId": "p2",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s2",
+          "startPointId": "p2",
+          "endPointId": "p3",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s3",
+          "startPointId": "p3",
+          "endPointId": "p4",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s4",
+          "startPointId": "p4",
+          "endPointId": "p5",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s5",
+          "startPointId": "p5",
+          "endPointId": "p6",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s6",
+          "startPointId": "p6",
+          "endPointId": "p7",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s7",
+          "startPointId": "p7",
+          "endPointId": "p8",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s8",
+          "startPointId": "p8",
+          "endPointId": "p9",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s9",
+          "startPointId": "p9",
+          "endPointId": "p10",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s10",
+          "startPointId": "p10",
+          "endPointId": "p11",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        }
+      ],
+      "name": "wb-street-settlement-2-2",
+      "smooth": true,
+      "coordinateSpace": "world"
+    },
+    {
+      "id": "wb-street-settlement-2-3",
+      "points": [
+        {
+          "id": "p0",
+          "position": [
+            -619.826,
+            -0.555,
+            689.442
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p1",
+          "position": [
+            -626.653,
+            -0.471,
+            685.271
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p2",
+          "position": [
+            -633.302,
+            -0.546,
+            680.823
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p3",
+          "position": [
+            -640.132,
+            -0.777,
+            676.657
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p4",
+          "position": [
+            -647.413,
+            -1.055,
+            673.344
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p5",
+          "position": [
+            -654.43,
+            -1.264,
+            669.502
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p6",
+          "position": [
+            -661.301,
+            -1.381,
+            665.404
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p7",
+          "position": [
+            -667.884,
+            -1.515,
+            660.858
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p8",
+          "position": [
+            -674.118,
+            -1.692,
+            655.845
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p9",
+          "position": [
+            -680.911,
+            -1.831,
+            651.619
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p10",
+          "position": [
+            -688.026,
+            -1.886,
+            647.961
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p11",
+          "position": [
+            -695.091,
+            -1.862,
+            644.207
+          ],
+          "width": 4,
+          "falloff": 3
+        }
+      ],
+      "segments": [
+        {
+          "id": "s0",
+          "startPointId": "p0",
+          "endPointId": "p1",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s1",
+          "startPointId": "p1",
+          "endPointId": "p2",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s2",
+          "startPointId": "p2",
+          "endPointId": "p3",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s3",
+          "startPointId": "p3",
+          "endPointId": "p4",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s4",
+          "startPointId": "p4",
+          "endPointId": "p5",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s5",
+          "startPointId": "p5",
+          "endPointId": "p6",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s6",
+          "startPointId": "p6",
+          "endPointId": "p7",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s7",
+          "startPointId": "p7",
+          "endPointId": "p8",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s8",
+          "startPointId": "p8",
+          "endPointId": "p9",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s9",
+          "startPointId": "p9",
+          "endPointId": "p10",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s10",
+          "startPointId": "p10",
+          "endPointId": "p11",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        }
+      ],
+      "name": "wb-street-settlement-2-3",
+      "smooth": true,
+      "coordinateSpace": "world"
+    },
+    {
+      "id": "wb-street-settlement-2-4",
+      "points": [
+        {
+          "id": "p0",
+          "position": [
+            -672.086,
+            -1.655,
+            654.913
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p1",
+          "position": [
+            -667.092,
+            -1.549,
+            648.662
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p2",
+          "position": [
+            -662.183,
+            -1.384,
+            642.346
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p3",
+          "position": [
+            -657.27,
+            -1.175,
+            636.032
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p4",
+          "position": [
+            -652.757,
+            -0.927,
+            629.427
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p5",
+          "position": [
+            -648.378,
+            -0.703,
+            622.732
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p6",
+          "position": [
+            -643.81,
+            -0.586,
+            616.164
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p7",
+          "position": [
+            -639.588,
+            -0.577,
+            609.369
+          ],
+          "width": 4,
+          "falloff": 3
+        }
+      ],
+      "segments": [
+        {
+          "id": "s0",
+          "startPointId": "p0",
+          "endPointId": "p1",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s1",
+          "startPointId": "p1",
+          "endPointId": "p2",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s2",
+          "startPointId": "p2",
+          "endPointId": "p3",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s3",
+          "startPointId": "p3",
+          "endPointId": "p4",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s4",
+          "startPointId": "p4",
+          "endPointId": "p5",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s5",
+          "startPointId": "p5",
+          "endPointId": "p6",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s6",
+          "startPointId": "p6",
+          "endPointId": "p7",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        }
+      ],
+      "name": "wb-street-settlement-2-4",
+      "smooth": true,
+      "coordinateSpace": "world"
+    },
+    {
+      "id": "wb-street-settlement-2-5",
+      "points": [
+        {
+          "id": "p0",
+          "position": [
+            -570.131,
+            -0.594,
+            780.046
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p1",
+          "position": [
+            -569.345,
+            -0.545,
+            772.085
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p2",
+          "position": [
+            -567.854,
+            -0.507,
+            764.225
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p3",
+          "position": [
+            -566.756,
+            -0.492,
+            756.301
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p4",
+          "position": [
+            -566.187,
+            -0.479,
+            748.321
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p5",
+          "position": [
+            -565.731,
+            -0.446,
+            740.334
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p6",
+          "position": [
+            -566.008,
+            -0.427,
+            732.339
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p7",
+          "position": [
+            -565.44,
+            -0.421,
+            724.359
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p8",
+          "position": [
+            -564.295,
+            -0.453,
+            716.441
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p9",
+          "position": [
+            -563.777,
+            -0.536,
+            708.458
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p10",
+          "position": [
+            -562.557,
+            -0.599,
+            700.552
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p11",
+          "position": [
+            -561.085,
+            -0.611,
+            692.688
+          ],
+          "width": 4,
+          "falloff": 3
+        }
+      ],
+      "segments": [
+        {
+          "id": "s0",
+          "startPointId": "p0",
+          "endPointId": "p1",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s1",
+          "startPointId": "p1",
+          "endPointId": "p2",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s2",
+          "startPointId": "p2",
+          "endPointId": "p3",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s3",
+          "startPointId": "p3",
+          "endPointId": "p4",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s4",
+          "startPointId": "p4",
+          "endPointId": "p5",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s5",
+          "startPointId": "p5",
+          "endPointId": "p6",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s6",
+          "startPointId": "p6",
+          "endPointId": "p7",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s7",
+          "startPointId": "p7",
+          "endPointId": "p8",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s8",
+          "startPointId": "p8",
+          "endPointId": "p9",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s9",
+          "startPointId": "p9",
+          "endPointId": "p10",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s10",
+          "startPointId": "p10",
+          "endPointId": "p11",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        }
+      ],
+      "name": "wb-street-settlement-2-5",
+      "smooth": true,
+      "coordinateSpace": "world"
+    },
+    {
+      "id": "wb-street-settlement-3-1",
+      "points": [
+        {
+          "id": "p0",
+          "position": [
+            -114.662,
+            -0.731,
+            146.412
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p1",
+          "position": [
+            -106.783,
+            -0.648,
+            145.022
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p2",
+          "position": [
+            -98.846,
+            -0.566,
+            144.022
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p3",
+          "position": [
+            -90.91,
+            -0.462,
+            143.013
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p4",
+          "position": [
+            -82.915,
+            -0.389,
+            142.74
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p5",
+          "position": [
+            -74.928,
+            -0.338,
+            142.282
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p6",
+          "position": [
+            -67.018,
+            -0.303,
+            141.081
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p7",
+          "position": [
+            -59.053,
+            -0.329,
+            140.335
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p8",
+          "position": [
+            -51.058,
+            -0.381,
+            140.057
+          ],
+          "width": 4,
+          "falloff": 3
+        },
+        {
+          "id": "p9",
+          "position": [
+            -43.06,
+            -0.43,
+            139.901
+          ],
+          "width": 4,
+          "falloff": 3
+        }
+      ],
+      "segments": [
+        {
+          "id": "s0",
+          "startPointId": "p0",
+          "endPointId": "p1",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s1",
+          "startPointId": "p1",
+          "endPointId": "p2",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s2",
+          "startPointId": "p2",
+          "endPointId": "p3",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s3",
+          "startPointId": "p3",
+          "endPointId": "p4",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s4",
+          "startPointId": "p4",
+          "endPointId": "p5",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s5",
+          "startPointId": "p5",
+          "endPointId": "p6",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s6",
+          "startPointId": "p6",
+          "endPointId": "p7",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s7",
+          "startPointId": "p7",
+          "endPointId": "p8",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        },
+        {
+          "id": "s8",
+          "startPointId": "p8",
+          "endPointId": "p9",
+          "deform": {
+            "enabled": true,
+            "raiseTerrain": true,
+            "lowerTerrain": true,
+            "flatten": true
+          },
+          "paint": {
+            "enabled": true,
+            "layerId": "dirt",
+            "strength": 1
+          }
+        }
+      ],
+      "name": "wb-street-settlement-3-1",
+      "smooth": true,
+      "coordinateSpace": "world"
+    }
+  ]
+}

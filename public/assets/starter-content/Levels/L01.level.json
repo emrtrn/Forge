@@ -1,0 +1,398 @@
+{
+  "schema": 1,
+  "name": "L01",
+  "loadGroups": [],
+  "instances": [
+    {
+      "assetId": "shape:cube",
+      "placements": []
+    },
+    {
+      "assetId": "forest-rock-05",
+      "placements": []
+    },
+    {
+      "assetId": "forest-rock-09",
+      "placements": []
+    },
+    {
+      "assetId": "forest-rock-01",
+      "placements": []
+    }
+  ],
+  "characters": [],
+  "worldSettings": {
+    "partition": {
+      "enabled": true,
+      "grids": {
+        "main": {
+          "cellSize": 128,
+          "loadRange": 384
+        },
+        "foliage": {
+          "cellSize": 64,
+          "loadRange": 256
+        }
+      }
+    },
+    "backgroundColor": "#a9c9df",
+    "ambientColor": "#ece6da",
+    "ambientIntensity": 1.1,
+    "viewDistance": 6000,
+    "gameMode": "forge.vehicle"
+  },
+  "worldCells": [
+    "-2_-6",
+    "-1_-6",
+    "-2_0",
+    "-1_0",
+    "1_0",
+    "2_0",
+    "-2_1",
+    "-1_1",
+    "1_1",
+    "2_1",
+    "1_2",
+    "-4_3",
+    "-3_3",
+    "2_3",
+    "3_3",
+    "-6_4",
+    "-5_4",
+    "-4_4",
+    "-6_5",
+    "-5_5",
+    "-6_6",
+    "-5_6",
+    "-5_7"
+  ],
+  "skyAtmosphere": {
+    "rayleigh": 1.4,
+    "turbidity": 3,
+    "mie": 0.003,
+    "mieDirectionalG": 0.8,
+    "skyLightCapture": {
+      "intensity": 0.5
+    }
+  },
+  "lights": [
+    {
+      "id": "sun",
+      "type": "directional",
+      "position": [
+        3,
+        9,
+        4
+      ],
+      "name": "Sun",
+      "rotation": [
+        -48,
+        35,
+        0
+      ],
+      "color": "#fff4e6",
+      "intensity": 4.2,
+      "castShadow": true
+    }
+  ],
+  "landscapes": [
+    {
+      "id": "terrain",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "dataRef": "assets/starter-content/Levels/L01.landscapes/terrain.terrain.json",
+      "name": "L01"
+    }
+  ],
+  "riverWaters": [
+    {
+      "id": "river-1-water-1",
+      "landscapeRef": "terrain",
+      "splineRef": "river-1",
+      "name": "River-1",
+      "coordinateSpace": "world",
+      "surfaceLevel": -1.968,
+      "reflectionQuality": "medium"
+    }
+  ],
+  "waterBodies": [
+    {
+      "schema": 1,
+      "kind": "lake",
+      "mode": "fillExisting",
+      "coordinateSpace": "world",
+      "id": "lake-1-water",
+      "terrainRef": "terrain",
+      "bounds": {
+        "min": [
+          506,
+          -808
+        ],
+        "max": [
+          630,
+          -686
+        ]
+      },
+      "seed": [
+        569.7,
+        -752.8
+      ],
+      "surfaceLevel": -0.792,
+      "bed": {
+        "points": [
+          [
+            609.4,
+            -752.6
+          ],
+          [
+            600.3,
+            -740.1
+          ],
+          [
+            594,
+            -728.7
+          ],
+          [
+            585.7,
+            -714.9
+          ],
+          [
+            570.1,
+            -707.6
+          ],
+          [
+            554.4,
+            -714.5
+          ],
+          [
+            547.5,
+            -730
+          ],
+          [
+            538.5,
+            -739.5
+          ],
+          [
+            531,
+            -752.6
+          ],
+          [
+            527.7,
+            -770.2
+          ],
+          [
+            541.9,
+            -780.9
+          ],
+          [
+            556.9,
+            -784.6
+          ],
+          [
+            570.1,
+            -784.9
+          ],
+          [
+            584.3,
+            -786.8
+          ],
+          [
+            600.3,
+            -782.8
+          ],
+          [
+            609.6,
+            -768.9
+          ]
+        ],
+        "smooth": false,
+        "smoothness": 0,
+        "maxDepth": 4,
+        "shoreSlopeDegrees": 14,
+        "transitionWidth": 16,
+        "shorePaint": {
+          "layerId": "riverbed",
+          "strength": 1
+        }
+      },
+      "name": "Lake-1",
+      "appearance": {
+        "surfaceWavesEnabled": true,
+        "wheelRipplesEnabled": true,
+        "wheelWetTrailEnabled": true,
+        "shoreWetnessEnabled": true,
+        "foamEnabled": true,
+        "causticsEnabled": true,
+        "absorptionDistance": 2,
+        "surfaceStrength": 2,
+        "surfaceRoughness": 0.2,
+        "normalScale": 1,
+        "rippleSpeed": 2,
+        "refractionStrength": 0.65,
+        "surfaceWaveHeight": 0.02,
+        "surfaceWaveLength": 12,
+        "surfaceWavePeriod": 5,
+        "surfaceWaveDirection": 30,
+        "surfaceWaveShoreDepth": 0.5,
+        "wheelRippleStrength": 3,
+        "wheelRippleSpeed": 1.8,
+        "wheelRippleWidth": 1,
+        "wheelRippleWavelength": 0.6,
+        "wheelRippleLifetime": 4,
+        "wheelRippleInterval": 0.12,
+        "wheelWetTrailLength": 5,
+        "wheelWetTrailStrength": 1,
+        "wheelWetTrailDrySeconds": 40,
+        "foamScale": 2,
+        "foamSpeed": 2,
+        "causticsStrength": 1,
+        "causticsScale": 1,
+        "causticsSpeed": 2,
+        "causticsDepthFade": 1,
+        "reflectionMode": "sharedPlanar",
+        "reflectionQuality": "medium"
+      }
+    },
+    {
+      "schema": 1,
+      "kind": "lake",
+      "mode": "fillExisting",
+      "coordinateSpace": "world",
+      "id": "lake-2-water",
+      "terrainRef": "terrain",
+      "bounds": {
+        "min": [
+          -434,
+          -398
+        ],
+        "max": [
+          -300,
+          -268
+        ]
+      },
+      "seed": [
+        -365.4,
+        -334
+      ],
+      "surfaceLevel": -1.811,
+      "bed": {
+        "points": [
+          [
+            -321.5,
+            -333.9
+          ],
+          [
+            -321.3,
+            -315.1
+          ],
+          [
+            -329.3,
+            -296.6
+          ],
+          [
+            -348.3,
+            -289.7
+          ],
+          [
+            -366.6,
+            -293.4
+          ],
+          [
+            -380.8,
+            -299.7
+          ],
+          [
+            -394.6,
+            -306
+          ],
+          [
+            -405.8,
+            -317.7
+          ],
+          [
+            -413,
+            -333.9
+          ],
+          [
+            -413.4,
+            -353.3
+          ],
+          [
+            -403.3,
+            -370.6
+          ],
+          [
+            -384.9,
+            -378
+          ],
+          [
+            -366.6,
+            -373.4
+          ],
+          [
+            -352,
+            -369.1
+          ],
+          [
+            -338.9,
+            -361.6
+          ],
+          [
+            -327.3,
+            -350.2
+          ]
+        ],
+        "smooth": false,
+        "smoothness": 0,
+        "maxDepth": 4,
+        "shoreSlopeDegrees": 14,
+        "transitionWidth": 16,
+        "shorePaint": {
+          "layerId": "riverbed",
+          "strength": 1
+        }
+      },
+      "name": "Lake-2",
+      "appearance": {
+        "surfaceWavesEnabled": true,
+        "wheelRipplesEnabled": true,
+        "wheelWetTrailEnabled": true,
+        "shoreWetnessEnabled": true,
+        "foamEnabled": true,
+        "causticsEnabled": true,
+        "absorptionDistance": 2,
+        "surfaceStrength": 2,
+        "surfaceRoughness": 0.2,
+        "normalScale": 1,
+        "rippleSpeed": 2,
+        "refractionStrength": 0.65,
+        "surfaceWaveHeight": 0.02,
+        "surfaceWaveLength": 12,
+        "surfaceWavePeriod": 5,
+        "surfaceWaveDirection": 30,
+        "surfaceWaveShoreDepth": 0.5,
+        "wheelRippleStrength": 3,
+        "wheelRippleSpeed": 1.8,
+        "wheelRippleWidth": 1,
+        "wheelRippleWavelength": 0.6,
+        "wheelRippleLifetime": 4,
+        "wheelRippleInterval": 0.12,
+        "wheelWetTrailLength": 5,
+        "wheelWetTrailStrength": 1,
+        "wheelWetTrailDrySeconds": 40,
+        "foamScale": 2,
+        "foamSpeed": 2,
+        "causticsStrength": 1,
+        "causticsScale": 1,
+        "causticsSpeed": 2,
+        "causticsDepthFade": 1,
+        "reflectionMode": "sharedPlanar",
+        "reflectionQuality": "medium"
+      }
+    }
+  ],
+  "actors": []
+}

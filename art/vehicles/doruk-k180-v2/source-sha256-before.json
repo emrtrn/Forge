@@ -1,0 +1,197 @@
+﻿[
+    {
+        "path":  "art/vehicles/doruk-k180/__pycache__/doruk-k180_texture.cpython-313.pyc",
+        "bytes":  47179,
+        "sha256":  "685CF233F3D1BAA04A2BACEF4AB71F01B3C1C049CC6FE6665654FE5654F6BCCD"
+    },
+    {
+        "path":  "art/vehicles/doruk-k180/DIMENSIONS.md",
+        "bytes":  1691,
+        "sha256":  "6B72AA11BD6FCC8ED1BA6AB1FAB9EB3B69EC257C11E124ED4D3FA63B8A625041"
+    },
+    {
+        "path":  "art/vehicles/doruk-k180/Doruk-K180_Master.blend",
+        "bytes":  1590023,
+        "sha256":  "027B9213996CF36A1874AC984FFCE9EE066D942EEC94FD5B19A379E77F770CFA"
+    },
+    {
+        "path":  "art/vehicles/doruk-k180/Doruk-K180_Master.blend1",
+        "bytes":  1006865,
+        "sha256":  "4E3C2BC668F2D1B5A63C1D59ADE9391703A6FC10B1BE67CFF0A03619F7C09EAD"
+    },
+    {
+        "path":  "art/vehicles/doruk-k180/doruk-k180_model.py",
+        "bytes":  65236,
+        "sha256":  "1232C762FA48E08AF1374A25136E4C28D6BFEB44EEF0CE8A0901054B319C1ACC"
+    },
+    {
+        "path":  "art/vehicles/doruk-k180/doruk-k180_texture.py",
+        "bytes":  24695,
+        "sha256":  "0977E4573010B239AABA2021DCFFF3B9EB47BD1BCB628A8A55A47B7C29AB1E7D"
+    },
+    {
+        "path":  "art/vehicles/doruk-k180/PARTS.md",
+        "bytes":  5030,
+        "sha256":  "17834D33AA241AC7C27FEBD69FFA38E0A158C50F49B08ACC713B084D8498A3B9"
+    },
+    {
+        "path":  "art/vehicles/doruk-k180/renders/exposed.png",
+        "bytes":  348514,
+        "sha256":  "235D5BB6514E4E3588CBB1B0018A16EB21912B99CB732B7A0C0103BEF94A729C"
+    },
+    {
+        "path":  "art/vehicles/doruk-k180/renders/front.png",
+        "bytes":  553342,
+        "sha256":  "C09CC9B9AA7607BB346532BE758E43812C3E2BD1B07EA55C1007E6C0A8C2304D"
+    },
+    {
+        "path":  "art/vehicles/doruk-k180/renders/left.png",
+        "bytes":  351008,
+        "sha256":  "0D1E7CF501026DF5A40B048F217B7896D560F83956454B68DBB79805B62CDC61"
+    },
+    {
+        "path":  "art/vehicles/doruk-k180/renders/nose.png",
+        "bytes":  709660,
+        "sha256":  "0A73860687F0D288C67C6AFE1EBEE9E9E59B2A60F74B4958279EC3FC4BDF2234"
+    },
+    {
+        "path":  "art/vehicles/doruk-k180/renders/rear.png",
+        "bytes":  439282,
+        "sha256":  "D97A9D0A26E2510E4EDF618FE11F94B9D379981A1D92B172B0AB9FD6B73EB78E"
+    },
+    {
+        "path":  "art/vehicles/doruk-k180/renders/right.png",
+        "bytes":  382220,
+        "sha256":  "F115B2CDB437806A00B3870231C3B39CF3AEF933FBE11AD8D594B297A6DE12D5"
+    },
+    {
+        "path":  "art/vehicles/doruk-k180/renders/three_quarter.png",
+        "bytes":  329613,
+        "sha256":  "9F3528DF17BC847BE5439B354B74BF09A9BDC2CFC193BF94F3448983C2E2A2E5"
+    },
+    {
+        "path":  "art/vehicles/doruk-k180/renders/three_quarter_rear.png",
+        "bytes":  334298,
+        "sha256":  "B10ED208E33C9ACD55223712BF9223796244152F6EA56B373EB1B0B4DA73D12D"
+    },
+    {
+        "path":  "art/vehicles/doruk-k180/renders/top.png",
+        "bytes":  335917,
+        "sha256":  "3B2A00A66ABCCC41EB7645B2BE596F76F3EF66B0DA3FAA23C0273C1B6114032E"
+    },
+    {
+        "path":  "art/vehicles/doruk-k180/renders/vc2-dented-bumper.png",
+        "bytes":  300227,
+        "sha256":  "199B037BF2A6EBE42DD992A01C42322F9699A7001C6E3557495AB77EA85D5079"
+    },
+    {
+        "path":  "art/vehicles/doruk-k180/renders/vc3-loose-bumper.png",
+        "bytes":  107468,
+        "sha256":  "E498623B850D6125261F446A757B08CE5D252976B489E9174C07DEF49535E8EC"
+    },
+    {
+        "path":  "art/vehicles/doruk-k180/renders/vc3-torn-bumper.png",
+        "bytes":  225690,
+        "sha256":  "53000B9326A38DD1EECDA0BE4841259B64570FF1E02D2F456528E1C35AC02787"
+    },
+    {
+        "path":  "art/vehicles/doruk-k180/renders/vc5-lost-headlight.png",
+        "bytes":  310421,
+        "sha256":  "C6FD4C97007ED652CEE020979F8FE5F9DA5B2561CAA21D6E1F725938A14AC922"
+    },
+    {
+        "path":  "art/vehicles/doruk-k180/renders/vc5-torn-bed-side.png",
+        "bytes":  200766,
+        "sha256":  "450C17DFF346C2F8CE77F8DF3D361F7AF1F9AE09D79CEB61B03A4A8F3EDE584A"
+    },
+    {
+        "path":  "art/vehicles/doruk-k180/renders/vc5-torn-door.png",
+        "bytes":  275463,
+        "sha256":  "93EB6F9AA1B086DD4D94E84A7F7A0B1A5782C025B389D2060E0F55C6BE7FD13B"
+    },
+    {
+        "path":  "art/vehicles/doruk-k180/renders/vc5-torn-fender.png",
+        "bytes":  202456,
+        "sha256":  "C4917AEF9DC00E0F4ACBFB2B1B8BDB3EFB4CDD2847556DB9C807D6EEE6BD9643"
+    },
+    {
+        "path":  "art/vehicles/doruk-k180/renders/vc5-torn-hood.png",
+        "bytes":  155484,
+        "sha256":  "59AB9D778195BBBD1A37C824CC5F1903B050D3D78B634D4B90690482F863654A"
+    },
+    {
+        "path":  "art/vehicles/doruk-k180/renders/vc5-torn-tailgate.png",
+        "bytes":  140283,
+        "sha256":  "1F8EF96F28B35ED8761C25F8009259A416EFDE549DCFDE3FB9B0FAF780C0429F"
+    },
+    {
+        "path":  "art/vehicles/doruk-k180/textures/M_Atlas_Cargo_Colour.png",
+        "bytes":  3235414,
+        "sha256":  "366674DDFABFD40B952EF0DC3C5FC1FF783B425EA7AEBCE3EF86E7B68DF56ED2"
+    },
+    {
+        "path":  "art/vehicles/doruk-k180/textures/M_Atlas_Cargo_Normal.png",
+        "bytes":  3946391,
+        "sha256":  "6E3B10F7D702F7718FF646073A05F9C3219F585361064654FBEF32EAD5CAD965"
+    },
+    {
+        "path":  "art/vehicles/doruk-k180/textures/M_Atlas_Cargo_Surface.png",
+        "bytes":  1670813,
+        "sha256":  "60A180EE76989DDEA2C07A4D173FA76CE6433910A0762B34146755F39CC064A2"
+    },
+    {
+        "path":  "art/vehicles/doruk-k180/textures/M_Atlas_Exterior_Colour.png",
+        "bytes":  11382399,
+        "sha256":  "9EAEFE432494DD39C45E50B39AE35411F8B006A7D2367D754FECB4507C4DBF28"
+    },
+    {
+        "path":  "art/vehicles/doruk-k180/textures/M_Atlas_Exterior_Normal.png",
+        "bytes":  5796333,
+        "sha256":  "CF5D52715A9D52A8952179147018067ACCFCB0EEED32E22A006418941010BEAD"
+    },
+    {
+        "path":  "art/vehicles/doruk-k180/textures/M_Atlas_Exterior_Surface.png",
+        "bytes":  9913853,
+        "sha256":  "545D331FE40FE462B19D7FD61578460D5DE8DC81CF6C7C7A11DA67C5A98975B3"
+    },
+    {
+        "path":  "art/vehicles/doruk-k180/textures/stamp.txt",
+        "bytes":  64,
+        "sha256":  "A16D8D29C78FE571D7E40395F7DF76DE988416AF2AEE34E7E78B113C77F2C9A6"
+    },
+    {
+        "path":  "public/assets/vehicles/doruk-k180/DorukK180.vehicle.json",
+        "bytes":  2405,
+        "sha256":  "E1506D5C0DFFC07E037B2295EF5EB0D67C9C29B6AA35A743CC355F5C5706B1B0"
+    },
+    {
+        "path":  "public/assets/vehicles/doruk-k180/doruk-k180_base.collision.json",
+        "bytes":  81,
+        "sha256":  "BA2F7ADA9B3040505CECC0016AB0CA9306BFBAF9E3DAF1C7C0E91076C483A307"
+    },
+    {
+        "path":  "public/assets/vehicles/doruk-k180/doruk-k180_base.deformable.json",
+        "bytes":  6961,
+        "sha256":  "627E509F2B24ED410D25D7B7970E63A36B47A762F3A75B39A180C86CEB03AA64"
+    },
+    {
+        "path":  "public/assets/vehicles/doruk-k180/doruk-k180_base.glb",
+        "bytes":  7958864,
+        "sha256":  "F71507549973FFF8FD254A380276D9A86766C84844369A7CD2AD21F9C008D8F7"
+    },
+    {
+        "path":  "public/assets/vehicles/doruk-k180/doruk-k180_base.uvw.json",
+        "bytes":  157,
+        "sha256":  "CBA69DF16FB1A511EB954CB7CA8979266D952D43D1E0E9131B7A89017C88E1A0"
+    },
+    {
+        "path":  "public/assets/vehicles/doruk-k180/doruk-k180_base.vertexcolors.json",
+        "bytes":  81,
+        "sha256":  "989A4425CE0D473C377297A8A48E33F3AC00F27FF46D30318909D675B2E7E659"
+    },
+    {
+        "path":  "public/assets/vehicles/doruk-k180/Script_DorukK180.actor.json",
+        "bytes":  2968,
+        "sha256":  "D400A3A4C6348A1D11910DC7B304338644CCADCFADF29BB91FC841EAF7164BCD"
+    }
+]

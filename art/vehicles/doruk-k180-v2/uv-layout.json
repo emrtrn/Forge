@@ -1,0 +1,14 @@
+{
+  "Exterior": {
+    "size": 4096,
+    "charts": 3431,
+    "base_texels_per_metre": 299.3,
+    "gutter_pixels": 5
+  },
+  "Cargo": {
+    "size": 2048,
+    "charts": 175,
+    "base_texels_per_metre": 265.0,
+    "gutter_pixels": 5
+  }
+}

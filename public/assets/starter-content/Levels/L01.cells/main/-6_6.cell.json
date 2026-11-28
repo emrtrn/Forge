@@ -1,0 +1,1000 @@
+{
+  "schema": 1,
+  "type": "worldCell",
+  "grid": "main",
+  "key": "-6_6",
+  "instances": [
+    {
+      "assetId": "shape:cube",
+      "placements": [
+        {
+          "id": "wb-building-settlement-2.p14",
+          "role": "building.residential.detached",
+          "position": [
+            -651.98,
+            2.5,
+            769.771
+          ],
+          "name": "building.residential.detached settlement-2.p14",
+          "rotation": [
+            0,
+            118.6,
+            0
+          ],
+          "scale": [
+            16.16,
+            13,
+            21.98
+          ],
+          "color": "#f2a65a"
+        },
+        {
+          "id": "wb-building-settlement-2.p15",
+          "role": "building.residential.detached",
+          "position": [
+            -647.248,
+            2.5,
+            781.53
+          ],
+          "name": "building.residential.detached settlement-2.p15",
+          "rotation": [
+            0,
+            103.3,
+            0
+          ],
+          "scale": [
+            21.1,
+            13,
+            21.42
+          ],
+          "color": "#f2a65a"
+        },
+        {
+          "id": "wb-building-settlement-2.p16",
+          "role": "building.residential.detached",
+          "position": [
+            -643.005,
+            0.92,
+            799.125
+          ],
+          "name": "building.residential.detached settlement-2.p16",
+          "rotation": [
+            0,
+            109,
+            0
+          ],
+          "scale": [
+            21.42,
+            7,
+            21.96
+          ],
+          "color": "#f2a65a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p14-3",
+          "role": "prop.fence.picket",
+          "position": [
+            -643.31,
+            0.178,
+            768.151
+          ],
+          "name": "prop.fence.picket settlement-2.p14",
+          "rotation": [
+            0,
+            -63.7,
+            0
+          ],
+          "scale": [
+            4.575,
+            2.607,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p14-4",
+          "role": "prop.fence.picket",
+          "position": [
+            -642.07,
+            0.189,
+            770.933
+          ],
+          "name": "prop.fence.picket settlement-2.p14",
+          "rotation": [
+            0,
+            -67.3,
+            0
+          ],
+          "scale": [
+            7.617,
+            2.621,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p14-5",
+          "role": "prop.fence.picket",
+          "position": [
+            -643.088,
+            0.201,
+            773.354
+          ],
+          "name": "prop.fence.picket settlement-2.p14",
+          "rotation": [
+            0,
+            -159.2,
+            0
+          ],
+          "scale": [
+            7.498,
+            2.604,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p14-6",
+          "role": "prop.fence.picket",
+          "position": [
+            -646.593,
+            0.2,
+            774.683
+          ],
+          "name": "prop.fence.picket settlement-2.p14",
+          "rotation": [
+            0,
+            -159.2,
+            0
+          ],
+          "scale": [
+            7.498,
+            2.6,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p14-7",
+          "role": "prop.fence.picket",
+          "position": [
+            -650.098,
+            0.2,
+            776.012
+          ],
+          "name": "prop.fence.picket settlement-2.p14",
+          "rotation": [
+            0,
+            -159.2,
+            0
+          ],
+          "scale": [
+            7.498,
+            2.6,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p14-8",
+          "role": "prop.fence.picket",
+          "position": [
+            -653.604,
+            0.2,
+            777.341
+          ],
+          "name": "prop.fence.picket settlement-2.p14",
+          "rotation": [
+            0,
+            -159.2,
+            0
+          ],
+          "scale": [
+            7.498,
+            2.6,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p14-9",
+          "role": "prop.fence.picket",
+          "position": [
+            -657.109,
+            0.177,
+            778.669
+          ],
+          "name": "prop.fence.picket settlement-2.p14",
+          "rotation": [
+            0,
+            -159.2,
+            0
+          ],
+          "scale": [
+            7.498,
+            2.63,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p14-10",
+          "role": "prop.fence.picket",
+          "position": [
+            -660.615,
+            0.153,
+            779.998
+          ],
+          "name": "prop.fence.picket settlement-2.p14",
+          "rotation": [
+            0,
+            -159.2,
+            0
+          ],
+          "scale": [
+            7.498,
+            2.623,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p14-11",
+          "role": "prop.fence.picket",
+          "position": [
+            -664.12,
+            0.145,
+            781.327
+          ],
+          "name": "prop.fence.picket settlement-2.p14",
+          "rotation": [
+            0,
+            -159.2,
+            0
+          ],
+          "scale": [
+            7.498,
+            2.602,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p14-12",
+          "role": "prop.fence.picket",
+          "position": [
+            -667.625,
+            0.149,
+            782.656
+          ],
+          "name": "prop.fence.picket settlement-2.p14",
+          "rotation": [
+            0,
+            -159.2,
+            0
+          ],
+          "scale": [
+            7.498,
+            2.618,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p14-13",
+          "role": "prop.fence.picket",
+          "position": [
+            -669.766,
+            0.14,
+            782.398
+          ],
+          "name": "prop.fence.picket settlement-2.p14",
+          "rotation": [
+            0,
+            112.8,
+            0
+          ],
+          "scale": [
+            4.002,
+            2.63,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p14-14",
+          "role": "prop.fence.picket",
+          "position": [
+            -670.614,
+            0.111,
+            780.56
+          ],
+          "name": "prop.fence.picket settlement-2.p14",
+          "rotation": [
+            0,
+            116.6,
+            0
+          ],
+          "scale": [
+            4.101,
+            2.629,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p14-15",
+          "role": "prop.fence.picket",
+          "position": [
+            -671.77,
+            0.073,
+            778.369
+          ],
+          "name": "prop.fence.picket settlement-2.p14",
+          "rotation": [
+            0,
+            118.6,
+            0
+          ],
+          "scale": [
+            5.809,
+            2.64,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p14-16",
+          "role": "prop.fence.picket",
+          "position": [
+            -673.173,
+            0.034,
+            775.917
+          ],
+          "name": "prop.fence.picket settlement-2.p14",
+          "rotation": [
+            0,
+            121,
+            0
+          ],
+          "scale": [
+            5.491,
+            2.639,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p14-17",
+          "role": "prop.fence.picket",
+          "position": [
+            -672.282,
+            0.026,
+            773.758
+          ],
+          "name": "prop.fence.picket settlement-2.p14",
+          "rotation": [
+            0,
+            31.6,
+            0
+          ],
+          "scale": [
+            7.498,
+            2.608,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p14-18",
+          "role": "prop.fence.picket",
+          "position": [
+            -669.089,
+            0.011,
+            771.795
+          ],
+          "name": "prop.fence.picket settlement-2.p14",
+          "rotation": [
+            0,
+            31.6,
+            0
+          ],
+          "scale": [
+            7.498,
+            2.627,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p14-19",
+          "role": "prop.fence.picket",
+          "position": [
+            -665.895,
+            -0.062,
+            769.832
+          ],
+          "name": "prop.fence.picket settlement-2.p14",
+          "rotation": [
+            0,
+            31.6,
+            0
+          ],
+          "scale": [
+            7.498,
+            2.689,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p15-1",
+          "role": "prop.fence.picket",
+          "position": [
+            -640.728,
+            0.206,
+            774.403
+          ],
+          "name": "prop.fence.picket settlement-2.p15",
+          "rotation": [
+            0,
+            -70.5,
+            0
+          ],
+          "scale": [
+            7.269,
+            2.605,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p15-6",
+          "role": "prop.fence.picket",
+          "position": [
+            -643.006,
+            0.199,
+            787.818
+          ],
+          "name": "prop.fence.picket settlement-2.p15",
+          "rotation": [
+            0,
+            -168.6,
+            0
+          ],
+          "scale": [
+            7.498,
+            2.6,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p15-7",
+          "role": "prop.fence.picket",
+          "position": [
+            -646.681,
+            0.199,
+            788.559
+          ],
+          "name": "prop.fence.picket settlement-2.p15",
+          "rotation": [
+            0,
+            -168.6,
+            0
+          ],
+          "scale": [
+            7.498,
+            2.6,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p15-8",
+          "role": "prop.fence.picket",
+          "position": [
+            -650.356,
+            0.199,
+            789.299
+          ],
+          "name": "prop.fence.picket settlement-2.p15",
+          "rotation": [
+            0,
+            -168.6,
+            0
+          ],
+          "scale": [
+            7.498,
+            2.6,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p15-9",
+          "role": "prop.fence.picket",
+          "position": [
+            -654.031,
+            0.19,
+            790.04
+          ],
+          "name": "prop.fence.picket settlement-2.p15",
+          "rotation": [
+            0,
+            -168.6,
+            0
+          ],
+          "scale": [
+            7.498,
+            2.612,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p15-10",
+          "role": "prop.fence.picket",
+          "position": [
+            -657.706,
+            0.192,
+            790.78
+          ],
+          "name": "prop.fence.picket settlement-2.p15",
+          "rotation": [
+            0,
+            -168.6,
+            0
+          ],
+          "scale": [
+            7.498,
+            2.618,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p15-11",
+          "role": "prop.fence.picket",
+          "position": [
+            -661.381,
+            0.215,
+            791.521
+          ],
+          "name": "prop.fence.picket settlement-2.p15",
+          "rotation": [
+            0,
+            -168.6,
+            0
+          ],
+          "scale": [
+            7.498,
+            2.638,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p15-12",
+          "role": "prop.fence.picket",
+          "position": [
+            -665.056,
+            0.256,
+            792.262
+          ],
+          "name": "prop.fence.picket settlement-2.p15",
+          "rotation": [
+            0,
+            -168.6,
+            0
+          ],
+          "scale": [
+            7.498,
+            2.652,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p15-13",
+          "role": "prop.fence.picket",
+          "position": [
+            -667.214,
+            0.272,
+            791.198
+          ],
+          "name": "prop.fence.picket settlement-2.p15",
+          "rotation": [
+            0,
+            102.6,
+            0
+          ],
+          "scale": [
+            5.876,
+            2.631,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p15-14",
+          "role": "prop.fence.picket",
+          "position": [
+            -667.861,
+            0.232,
+            788.368
+          ],
+          "name": "prop.fence.picket settlement-2.p15",
+          "rotation": [
+            0,
+            103.2,
+            0
+          ],
+          "scale": [
+            5.741,
+            2.643,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p15-15",
+          "role": "prop.fence.picket",
+          "position": [
+            -668.388,
+            0.204,
+            786.263
+          ],
+          "name": "prop.fence.picket settlement-2.p15",
+          "rotation": [
+            0,
+            105.8,
+            0
+          ],
+          "scale": [
+            2.938,
+            2.623,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p15-16",
+          "role": "prop.fence.picket",
+          "position": [
+            -668.983,
+            0.171,
+            784.438
+          ],
+          "name": "prop.fence.picket settlement-2.p15",
+          "rotation": [
+            0,
+            109.5,
+            0
+          ],
+          "scale": [
+            4.744,
+            2.635,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p16-10",
+          "role": "prop.fence.picket",
+          "position": [
+            -640.294,
+            0.074,
+            809.172
+          ],
+          "name": "prop.fence.picket settlement-2.p16",
+          "rotation": [
+            0,
+            -158.5,
+            0
+          ],
+          "scale": [
+            7.498,
+            2.615,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p16-11",
+          "role": "prop.fence.picket",
+          "position": [
+            -643.783,
+            0.089,
+            810.545
+          ],
+          "name": "prop.fence.picket settlement-2.p16",
+          "rotation": [
+            0,
+            -158.5,
+            0
+          ],
+          "scale": [
+            7.498,
+            2.613,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p16-12",
+          "role": "prop.fence.picket",
+          "position": [
+            -647.271,
+            0.1,
+            811.917
+          ],
+          "name": "prop.fence.picket settlement-2.p16",
+          "rotation": [
+            0,
+            -158.5,
+            0
+          ],
+          "scale": [
+            7.498,
+            2.609,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p16-13",
+          "role": "prop.fence.picket",
+          "position": [
+            -650.76,
+            0.112,
+            813.29
+          ],
+          "name": "prop.fence.picket settlement-2.p16",
+          "rotation": [
+            0,
+            -158.5,
+            0
+          ],
+          "scale": [
+            7.498,
+            2.62,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p16-14",
+          "role": "prop.fence.picket",
+          "position": [
+            -654.248,
+            0.136,
+            814.662
+          ],
+          "name": "prop.fence.picket settlement-2.p16",
+          "rotation": [
+            0,
+            -158.5,
+            0
+          ],
+          "scale": [
+            7.498,
+            2.635,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p16-15",
+          "role": "prop.fence.picket",
+          "position": [
+            -657.737,
+            0.175,
+            816.035
+          ],
+          "name": "prop.fence.picket settlement-2.p16",
+          "rotation": [
+            0,
+            -158.5,
+            0
+          ],
+          "scale": [
+            7.498,
+            2.65,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p16-16",
+          "role": "prop.fence.picket",
+          "position": [
+            -659.907,
+            0.209,
+            815.584
+          ],
+          "name": "prop.fence.picket settlement-2.p16",
+          "rotation": [
+            0,
+            110.5,
+            0
+          ],
+          "scale": [
+            4.856,
+            2.606,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p16-17",
+          "role": "prop.fence.picket",
+          "position": [
+            -660.759,
+            0.208,
+            813.311
+          ],
+          "name": "prop.fence.picket settlement-2.p16",
+          "rotation": [
+            0,
+            110.5,
+            0
+          ],
+          "scale": [
+            4.856,
+            2.602,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p16-18",
+          "role": "prop.fence.picket",
+          "position": [
+            -661.849,
+            0.213,
+            810.336
+          ],
+          "name": "prop.fence.picket settlement-2.p16",
+          "rotation": [
+            0,
+            109.9,
+            0
+          ],
+          "scale": [
+            7.817,
+            2.617,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p16-19",
+          "role": "prop.fence.picket",
+          "position": [
+            -662.945,
+            0.231,
+            807.236
+          ],
+          "name": "prop.fence.picket settlement-2.p16",
+          "rotation": [
+            0,
+            108.9,
+            0
+          ],
+          "scale": [
+            5.335,
+            2.62,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p16-20",
+          "role": "prop.fence.picket",
+          "position": [
+            -663.81,
+            0.252,
+            804.713
+          ],
+          "name": "prop.fence.picket settlement-2.p16",
+          "rotation": [
+            0,
+            108.9,
+            0
+          ],
+          "scale": [
+            5.335,
+            2.624,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p16-21",
+          "role": "prop.fence.picket",
+          "position": [
+            -664.649,
+            0.276,
+            801.969
+          ],
+          "name": "prop.fence.picket settlement-2.p16",
+          "rotation": [
+            0,
+            105.3,
+            0
+          ],
+          "scale": [
+            6.146,
+            2.623,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p16-22",
+          "role": "prop.fence.picket",
+          "position": [
+            -665.462,
+            0.297,
+            799.006
+          ],
+          "name": "prop.fence.picket settlement-2.p16",
+          "rotation": [
+            0,
+            105.3,
+            0
+          ],
+          "scale": [
+            6.146,
+            2.615,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p16-23",
+          "role": "prop.fence.picket",
+          "position": [
+            -666.124,
+            0.308,
+            796.301
+          ],
+          "name": "prop.fence.picket settlement-2.p16",
+          "rotation": [
+            0,
+            101.8,
+            0
+          ],
+          "scale": [
+            4.998,
+            2.601,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        },
+        {
+          "id": "wb-fence-settlement-2.p16-24",
+          "role": "prop.fence.picket",
+          "position": [
+            -666.637,
+            0.298,
+            793.855
+          ],
+          "name": "prop.fence.picket settlement-2.p16",
+          "rotation": [
+            0,
+            101.8,
+            0
+          ],
+          "scale": [
+            4.998,
+            2.613,
+            0.2
+          ],
+          "color": "#f5cf3a"
+        }
+      ]
+    }
+  ]
+}

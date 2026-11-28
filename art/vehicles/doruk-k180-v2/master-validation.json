@@ -1,0 +1,50 @@
+{
+  "Cargo_BaseColor.png": {
+    "relative_path": "//textures\\Cargo_BaseColor.png",
+    "size": [
+      2048,
+      2048
+    ],
+    "colour_space": "sRGB"
+  },
+  "Cargo_MetalRough.png": {
+    "relative_path": "//textures\\Cargo_MetalRough.png",
+    "size": [
+      2048,
+      2048
+    ],
+    "colour_space": "Non-Color"
+  },
+  "Cargo_Normal.png": {
+    "relative_path": "//textures\\Cargo_Normal.png",
+    "size": [
+      2048,
+      2048
+    ],
+    "colour_space": "Non-Color"
+  },
+  "Exterior_BaseColor.png": {
+    "relative_path": "//textures\\Exterior_BaseColor.png",
+    "size": [
+      4096,
+      4096
+    ],
+    "colour_space": "sRGB"
+  },
+  "Exterior_MetalRough.png": {
+    "relative_path": "//textures\\Exterior_MetalRough.png",
+    "size": [
+      4096,
+      4096
+    ],
+    "colour_space": "Non-Color"
+  },
+  "Exterior_Normal.png": {
+    "relative_path": "//textures\\Exterior_Normal.png",
+    "size": [
+      4096,
+      4096
+    ],
+    "colour_space": "Non-Color"
+  }
+}

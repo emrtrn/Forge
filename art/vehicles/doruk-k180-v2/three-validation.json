@@ -1,0 +1,50 @@
+{
+  "revision": "187",
+  "embeddedTextureSizes": [
+    [
+      4096,
+      4096
+    ],
+    [
+      4096,
+      4096
+    ],
+    [
+      4096,
+      4096
+    ],
+    [
+      2048,
+      2048
+    ],
+    [
+      2048,
+      2048
+    ],
+    [
+      2048,
+      2048
+    ]
+  ],
+  "materials": {
+    "K180 V2 • Exterior": "MeshStandardMaterial",
+    "K180 V2 • Cargo": "MeshStandardMaterial",
+    "M_Fittings": "MeshStandardMaterial",
+    "M_Rubber": "MeshStandardMaterial",
+    "M_Tyre": "MeshStandardMaterial",
+    "M_Reflector": "MeshStandardMaterial",
+    "M_Glass": "MeshPhysicalMaterial",
+    "M_Amber": "MeshPhysicalMaterial",
+    "M_Lamp": "MeshPhysicalMaterial",
+    "M_Red": "MeshPhysicalMaterial",
+    "Moulded sidewall letters": "MeshStandardMaterial"
+  },
+  "meshBounds": [
+    2.799999952316284,
+    2.6499958634376526,
+    7.070874359458685
+  ],
+  "webglError": 0,
+  "errors": [],
+  "unexpected": []
+}

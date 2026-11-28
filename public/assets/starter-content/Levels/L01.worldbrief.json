@@ -1,0 +1,537 @@
+{
+  "schema": 1,
+  "type": "worldBrief",
+  "id": "L01",
+  "name": "L01",
+  "seed": 39015,
+  "frame": {
+    "east": 0,
+    "north": 0,
+    "elevation": 0
+  },
+  "area": {
+    "west": -1024,
+    "east": 1024,
+    "south": -1024,
+    "north": 1024
+  },
+  "terrain": {
+    "id": "terrain",
+    "name": "L01",
+    "tileQuads": 128,
+    "spacing": 2,
+    "heightRange": [
+      -60,
+      206
+    ],
+    "relief": {
+      "clear": {
+        "settlements": {
+          "inner": 40,
+          "falloff": 300
+        },
+        "roads": {
+          "inner": 20,
+          "falloff": 180
+        },
+        "water": {
+          "inner": 25,
+          "falloff": 200
+        },
+        "valleyFloors": {
+          "inner": 10,
+          "falloff": 200
+        }
+      },
+      "hills": {
+        "height": 8,
+        "wavelength": 300
+      },
+      "mountains": {
+        "height": 108.8,
+        "lift": 16.3,
+        "wavelength": 850,
+        "spurStretch": 0.7,
+        "directionDeg": 76
+      }
+    }
+  },
+  "regionProfile": "assets/world-builder/Levels/WbPilotValley.regionprofile.json",
+  "cover": {
+    "file": "assets/world-builder/covers/forest.cover.json",
+    "forest": "low",
+    "rocks": "low",
+    "fields": "low"
+  },
+  "valleys": [],
+  "regions": [],
+  "water": [
+    {
+      "id": "river-1",
+      "kind": "river",
+      "line": [
+        [
+          704,
+          -432
+        ],
+        [
+          656,
+          -384
+        ],
+        [
+          608,
+          -343.1
+        ],
+        [
+          560,
+          -328.9
+        ],
+        [
+          512,
+          -341.3
+        ],
+        [
+          464,
+          -368
+        ],
+        [
+          416,
+          -387.6
+        ],
+        [
+          368,
+          -396.4
+        ],
+        [
+          320,
+          -394.7
+        ],
+        [
+          272,
+          -382.2
+        ],
+        [
+          224,
+          -360.9
+        ],
+        [
+          176,
+          -330.7
+        ],
+        [
+          128,
+          -316.4
+        ],
+        [
+          80,
+          -327.1
+        ],
+        [
+          32,
+          -366.2
+        ],
+        [
+          -16,
+          -401.8
+        ],
+        [
+          -64,
+          -423.1
+        ],
+        [
+          -112,
+          -430.2
+        ],
+        [
+          -160,
+          -424.9
+        ],
+        [
+          -208,
+          -412.4
+        ],
+        [
+          -256,
+          -412.4
+        ],
+        [
+          -304,
+          -435.6
+        ],
+        [
+          -352,
+          -480
+        ],
+        [
+          -396.4,
+          -528
+        ],
+        [
+          -416,
+          -576
+        ],
+        [
+          -416,
+          -624
+        ],
+        [
+          -398.2,
+          -672
+        ],
+        [
+          -391.1,
+          -720
+        ],
+        [
+          -391.1,
+          -768
+        ],
+        [
+          -403.6,
+          -816
+        ],
+        [
+          -424.9,
+          -864
+        ],
+        [
+          -456.9,
+          -910.2
+        ],
+        [
+          -497.8,
+          -951.1
+        ],
+        [
+          -544,
+          -981.3
+        ],
+        [
+          -592,
+          -999.1
+        ],
+        [
+          -640,
+          -1010.3
+        ],
+        [
+          -688,
+          -1022
+        ]
+      ],
+      "width": 8,
+      "bedDepth": 2.2,
+      "surfaceDepth": 1
+    },
+    {
+      "id": "lake-1",
+      "kind": "lake",
+      "polygon": [
+        [
+          609.4,
+          752.6
+        ],
+        [
+          600.3,
+          740.1
+        ],
+        [
+          594,
+          728.7
+        ],
+        [
+          585.7,
+          714.9
+        ],
+        [
+          570.1,
+          707.6
+        ],
+        [
+          554.4,
+          714.5
+        ],
+        [
+          547.5,
+          730
+        ],
+        [
+          538.5,
+          739.5
+        ],
+        [
+          531,
+          752.6
+        ],
+        [
+          527.7,
+          770.2
+        ],
+        [
+          541.9,
+          780.9
+        ],
+        [
+          556.9,
+          784.6
+        ],
+        [
+          570.1,
+          784.9
+        ],
+        [
+          584.3,
+          786.8
+        ],
+        [
+          600.3,
+          782.8
+        ],
+        [
+          609.6,
+          768.9
+        ]
+      ],
+      "bedDepth": 4
+    },
+    {
+      "id": "lake-2",
+      "kind": "lake",
+      "polygon": [
+        [
+          -321.5,
+          333.9
+        ],
+        [
+          -321.3,
+          315.1
+        ],
+        [
+          -329.3,
+          296.6
+        ],
+        [
+          -348.3,
+          289.7
+        ],
+        [
+          -366.6,
+          293.4
+        ],
+        [
+          -380.8,
+          299.7
+        ],
+        [
+          -394.6,
+          306
+        ],
+        [
+          -405.8,
+          317.7
+        ],
+        [
+          -413,
+          333.9
+        ],
+        [
+          -413.4,
+          353.3
+        ],
+        [
+          -403.3,
+          370.6
+        ],
+        [
+          -384.9,
+          378
+        ],
+        [
+          -366.6,
+          373.4
+        ],
+        [
+          -352,
+          369.1
+        ],
+        [
+          -338.9,
+          361.6
+        ],
+        [
+          -327.3,
+          350.2
+        ]
+      ],
+      "bedDepth": 4
+    }
+  ],
+  "roads": {
+    "nodes": [
+      {
+        "id": "settlement-1",
+        "at": [
+          350.9,
+          -118.7
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "settlement-2",
+        "at": [
+          -667.5,
+          -737.9
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "settlement-3",
+        "at": [
+          -118.1,
+          -211.4
+        ],
+        "kind": "junction"
+      },
+      {
+        "id": "settlement-4",
+        "at": [
+          -97.2,
+          733.2
+        ],
+        "kind": "junction"
+      }
+    ],
+    "edges": [
+      {
+        "id": "settlement-1-settlement-3",
+        "from": "settlement-1",
+        "to": "settlement-3",
+        "roadClass": "track"
+      },
+      {
+        "id": "settlement-3-settlement-2",
+        "from": "settlement-3",
+        "to": "settlement-2",
+        "roadClass": "track"
+      },
+      {
+        "id": "settlement-3-settlement-4",
+        "from": "settlement-3",
+        "to": "settlement-4",
+        "roadClass": "track"
+      }
+    ]
+  },
+  "landmarks": [],
+  "settlements": [
+    {
+      "id": "settlement-1",
+      "type": "village",
+      "center": [
+        350.9,
+        -118.7
+      ],
+      "radius": 200,
+      "population": 180
+    },
+    {
+      "id": "settlement-2",
+      "type": "village",
+      "center": [
+        -667.5,
+        -737.9
+      ],
+      "radius": 200,
+      "population": 180
+    },
+    {
+      "id": "settlement-3",
+      "type": "hamlet",
+      "center": [
+        -118.1,
+        -211.4
+      ],
+      "radius": 90,
+      "population": 40
+    },
+    {
+      "id": "settlement-4",
+      "type": "hamlet",
+      "center": [
+        -97.2,
+        733.2
+      ],
+      "radius": 90,
+      "population": 40
+    }
+  ],
+  "props": [],
+  "models": [
+    {
+      "role": "prop.rock",
+      "source": "ready",
+      "file": "assets/starter-content/StaticMeshes/Environment/Forest_Rock_02.glb",
+      "variant": "high"
+    },
+    {
+      "role": "prop.rock",
+      "source": "ready",
+      "file": "assets/starter-content/StaticMeshes/Environment/Forest_Rock_03.glb",
+      "variant": "high"
+    },
+    {
+      "role": "prop.rock",
+      "source": "ready",
+      "file": "assets/starter-content/StaticMeshes/Environment/Forest_Rock_06.glb",
+      "variant": "high"
+    },
+    {
+      "role": "prop.rock",
+      "source": "ready",
+      "file": "assets/starter-content/StaticMeshes/Environment/Forest_Rock_07.glb",
+      "variant": "high"
+    },
+    {
+      "role": "prop.rock",
+      "source": "ready",
+      "file": "assets/starter-content/StaticMeshes/Environment/Forest_Rock_03.glb",
+      "variant": "slope"
+    },
+    {
+      "role": "prop.rock",
+      "source": "ready",
+      "file": "assets/starter-content/StaticMeshes/Environment/Forest_Rock_05.glb",
+      "variant": "slope"
+    },
+    {
+      "role": "prop.rock",
+      "source": "ready",
+      "file": "assets/starter-content/StaticMeshes/Environment/Forest_Rock_08.glb",
+      "variant": "slope"
+    },
+    {
+      "role": "prop.rock",
+      "source": "ready",
+      "file": "assets/starter-content/StaticMeshes/Environment/Forest_Rock_01.glb",
+      "variant": "river"
+    },
+    {
+      "role": "prop.rock",
+      "source": "ready",
+      "file": "assets/starter-content/StaticMeshes/Environment/Forest_Rock_04.glb",
+      "variant": "river"
+    },
+    {
+      "role": "prop.rock",
+      "source": "ready",
+      "file": "assets/starter-content/StaticMeshes/Environment/Forest_Rock_05.glb",
+      "variant": "river"
+    },
+    {
+      "role": "prop.rock",
+      "source": "ready",
+      "file": "assets/starter-content/StaticMeshes/Environment/Forest_Rock_09.glb",
+      "variant": "river"
+    }
+  ]
+}

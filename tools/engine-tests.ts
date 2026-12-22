@@ -1109,6 +1109,7 @@ import { registerSaveGameModuleTests } from "../tests/engine/saveGameModule.test
 import { registerRuntimeUiModuleTests } from "../tests/engine/runtimeUiModule.test";
 import { registerSkeletalAnimationModuleTests } from "../tests/engine/skeletalAnimationModule.test";
 import { registerCharacterMovementModuleTests } from "../tests/engine/characterMovementModule.test";
+import { registerFpsCharacterGameModeTests } from "../tests/engine/fpsCharacterGameMode.test";
 import { registerRtsCameraGameModeTests } from "../tests/engine/rtsCameraGameMode.test";
 import { registerVehicleRuntimeTests } from "../tests/engine/vehicleRuntime.test";
 import { registerWheelSurfaceFxTests } from "../tests/engine/wheelSurfaceFx.test";
@@ -1318,6 +1319,7 @@ await registerSaveGameModuleTests(check, checkAsync);
 await registerRuntimeUiModuleTests(check, checkAsync);
 await registerSkeletalAnimationModuleTests(check, checkAsync);
 registerCharacterMovementModuleTests(check);
+registerFpsCharacterGameModeTests(check);
 registerRtsCameraGameModeTests(check);
 registerVehicleRuntimeTests(check);
 await registerWheelSurfaceFxTests(check, checkAsync);
@@ -19433,6 +19435,35 @@ check("static mesh material slots follow unique GLB material order across primit
   bodyMaterial.dispose();
   trimMaterial.dispose();
   overrideMaterial.dispose();
+});
+
+check("a mesh's baked occlusion on the second UV set survives material slot assignment", () => {
+  const bakedMap = new Texture();
+  bakedMap.channel = 1;
+  const tiledMap = new Texture();
+  const baked = new Mesh(new BoxGeometry(), new MeshStandardMaterial({ aoMap: bakedMap }));
+  const tiled = new Mesh(new BoxGeometry(), new MeshStandardMaterial({ aoMap: tiledMap }));
+  const shared = new MeshStandardMaterial({ color: "#804020" });
+  const assign = (mesh: Mesh) => {
+    const root = new Group();
+    root.add(mesh);
+    applyMaterialSlotOverrides(root, { schema: 1, slots: ["plaster"] }, () => shared);
+    return mesh.material as MeshStandardMaterial;
+  };
+  const other = new Mesh(new BoxGeometry(), new MeshStandardMaterial({ aoMap: bakedMap }));
+
+  const variant = assign(baked);
+  assert.notEqual(variant, shared);
+  assert.equal(variant.aoMap, bakedMap);
+  assert.equal(variant.color.getHex(), shared.color.getHex());
+  // Two meshes sharing one bake share one material, so they still batch.
+  assert.equal(assign(other), variant);
+  // A map on the first UV set tiles with the surface and is replaced with it.
+  assert.equal(assign(tiled), shared);
+  let disposed = false;
+  variant.addEventListener("dispose", () => (disposed = true));
+  shared.dispose();
+  assert.equal(disposed, true);
 });
 
 check("skeleton save payload requires a .skeleton.json path and canonical metadata", () => {

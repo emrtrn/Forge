@@ -23,6 +23,9 @@ export const DEFAULT_GAME_MODE_ID = "forge.defaultCamera";
 /** Third-person Game Mode that possesses a player character at the Player Start. */
 export const TPS_GAME_MODE_ID = "forge.tpsCharacter";
 
+/** Walks the same player character as TPS, seen from its eyes. */
+export const FPS_GAME_MODE_ID = "forge.fpsCharacter";
+
 /** Characterless top-down strategy Game Mode: edge-pan, wheel zoom, click select. */
 export const RTS_GAME_MODE_ID = "forge.rtsCamera";
 
@@ -43,6 +46,11 @@ export const GAME_MODE_OPTIONS: readonly GameModeOption[] = [
     id: TPS_GAME_MODE_ID,
     displayName: "TPS Character",
     description: "Possesses an input-driven character with a third-person follow camera.",
+  },
+  {
+    id: FPS_GAME_MODE_ID,
+    displayName: "FPS Character",
+    description: "Walks an input-driven character and looks out of its eyes.",
   },
   {
     id: RTS_GAME_MODE_ID,

@@ -5,7 +5,7 @@
  */
 import { readOptionalSidecar } from "@/project/contentLoader";
 import { requireSidecar } from "@engine/assets/contentValidation";
-import { Mesh, type Material, type Object3D } from "three";
+import { Mesh, MeshStandardMaterial, type Material, type Object3D, type Texture } from "three";
 
 export interface AssetMaterialSlotsDef {
   schema: 1;
@@ -81,10 +81,48 @@ export function applyMaterialSlotOverrides(
     const resolved = materials.map((material, localIndex) => {
       const slotIndex = slotByMaterial.get(material) ?? localIndex;
       const materialId = activeSlots.slots[slotIndex] ?? "";
-      return transform((materialId ? materialForSlot(materialId) : undefined) ?? material);
+      const override = materialId ? materialForSlot(materialId) : undefined;
+      return transform(override ? withBakedOcclusion(override, material) : material);
     });
     object.material = Array.isArray(object.material) || resolved.length > 1 ? resolved : resolved[0]!;
   });
+}
+
+const bakedVariants = new WeakMap<Material, Map<Texture, Material>>();
+
+/**
+ * Keeps a mesh's own baked occlusion when a shared material is assigned to it.
+ *
+ * A glTF `occlusionTexture` on the second UV set is baked for that one mesh (a
+ * room's corners, the shade under a bench), so it belongs to the mesh, not to
+ * the surface: the assigned material supplies everything else. An occlusion map
+ * on the first UV set tiles with the surface and is replaced as before.
+ */
+export function withBakedOcclusion(override: Material, source: Material): Material {
+  if (!(source instanceof MeshStandardMaterial) || !(override instanceof MeshStandardMaterial)) {
+    return override;
+  }
+  const baked = source.aoMap;
+  // A layer-blend material reads its own occlusion in a patched shader that `clone` drops.
+  if (!baked || baked.channel !== 1 || override.defines?.FORGE_LAYER_BLEND !== undefined) {
+    return override;
+  }
+  let variants = bakedVariants.get(override);
+  if (!variants) bakedVariants.set(override, (variants = new Map()));
+  const cached = variants.get(baked);
+  if (cached) return cached;
+  const variant = override.clone();
+  variant.aoMap = baked;
+  variant.aoMapIntensity = source.aoMapIntensity;
+  variants.set(baked, variant);
+  // The variant lives exactly as long as the shared material it was made from.
+  const dispose = () => {
+    override.removeEventListener("dispose", dispose);
+    variants.delete(baked);
+    variant.dispose();
+  };
+  override.addEventListener("dispose", dispose);
+  return variant;
 }
 
 export function resolveMeshMaterialSlots(

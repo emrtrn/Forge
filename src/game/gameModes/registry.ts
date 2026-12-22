@@ -6,15 +6,20 @@
  */
 import { DEFAULT_GAME_MODE_ID } from "./catalog";
 import { defaultCameraGameMode } from "./defaultCameraGameMode";
+import { fpsCharacterGameMode } from "./fpsCharacterGameMode";
 import { rtsCameraGameMode } from "./rtsCameraGameMode";
 import { tpsCharacterGameMode } from "./tpsCharacterGameMode";
 import { vehicleGameMode } from "./vehicleGameMode";
 import type { GameModeDefinition } from "@/scene/gameModeTypes";
 
 const MODES = new Map<string, GameModeDefinition>(
-  [defaultCameraGameMode, tpsCharacterGameMode, rtsCameraGameMode, vehicleGameMode].map(
-    (mode) => [mode.id, mode],
-  ),
+  [
+    defaultCameraGameMode,
+    tpsCharacterGameMode,
+    fpsCharacterGameMode,
+    rtsCameraGameMode,
+    vehicleGameMode,
+  ].map((mode) => [mode.id, mode]),
 );
 
 export { DEFAULT_GAME_MODE_ID } from "./catalog";

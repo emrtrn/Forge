@@ -4864,10 +4864,9 @@ export class RuntimeSceneApp implements RuntimeStatsApp {
       }
       if (isMarkerAssetId(assetId)) continue;
       const batch = this.buildInstancedBatch(assetId, placements, indices);
-      // Unlike the level-wide eager batches, a cell batch is compact enough to cull.
+      // Computed while the cell loads, so its first drawn frame does not pay for it.
       for (const mesh of batch.meshes) {
         mesh.computeBoundingSphere();
-        mesh.frustumCulled = true;
       }
       this.registerDetailCulling(assetId, batch.group, true);
       this.scene.add(tagSceneSource(batch.group, "static-mesh"));

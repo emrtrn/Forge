@@ -95,7 +95,9 @@ export function createInstancedModelGroup(
 
     const instanced = new InstancedMesh(object.geometry, object.material, items.length);
     instanced.name = `${assetId}-${object.name || "mesh"}`;
-    instanced.frustumCulled = false;
+    // three.js culls by the sphere around every instance, computed on first use.
+    // Whoever moves an instance afterwards must reset or recompute `boundingSphere`.
+    instanced.frustumCulled = true;
     instanced.castShadow = castShadow;
     instanced.receiveShadow = receiveShadow;
     instanced.userData.assetId = assetId;

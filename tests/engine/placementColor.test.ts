@@ -5,7 +5,7 @@
  * shows exactly that colour while uncoloured instances keep the material's.
  */
 import assert from "node:assert/strict";
-import { BoxGeometry, Color, Group, Mesh, MeshStandardMaterial, Matrix4 } from "three";
+import { BoxGeometry, Color, Frustum, Group, Mesh, MeshStandardMaterial, Matrix4, PerspectiveCamera } from "three";
 import type { GLTF } from "three/examples/jsm/loaders/GLTFLoader.js";
 
 import { clonePlacement } from "../../editor/core/layoutSnapshots";
@@ -36,6 +36,21 @@ export function registerPlacementColorTests(check: Check): void {
     for (const color of ["red", "#fff", "#12345g", 7]) {
       assert.throws(() => validatePlacement({ position: [0, 0, 0], color }), /placement color must be a #rrggbb color/, String(color));
     }
+  });
+
+  check("placed models: a batch outside the view is culled, by a sphere around all its instances", () => {
+    const at = (x: number) => ({ matrix: new Matrix4().makeTranslation(x, 0, 0), hidden: false });
+    const [mesh] = createInstancedModelGroup({ assetId: "shape:cube", gltf: model("#ffffff").gltf, items: [at(0), at(20)], castShadow: false, receiveShadow: false }).meshes;
+    assert.equal(mesh!.frustumCulled, true);
+    const camera = new PerspectiveCamera(60, 1, 0.1, 100);
+    const sees = (x: number, z: number, lookX: number, lookZ: number) => {
+      camera.position.set(x, 0, z);
+      camera.lookAt(lookX, 0, lookZ);
+      camera.updateMatrixWorld();
+      return new Frustum().setFromProjectionMatrix(new Matrix4().multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse)).intersectsObject(mesh!);
+    };
+    assert.equal(sees(20, 5, 20, 0), true, "the far instance keeps the batch drawn");
+    assert.equal(sees(10, 30, 10, 60), false, "a batch behind the camera is skipped");
   });
 
   check("placement color: instances show their colour over the material's; uncoloured ones keep it", () => {

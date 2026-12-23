@@ -5,6 +5,7 @@
  */
 import { readOptionalSidecar } from "@/project/contentLoader";
 import { requireSidecar } from "@engine/assets/contentValidation";
+import { refreshMeshCastShadow } from "@engine/render-three/shadowCasting";
 import { Mesh, MeshStandardMaterial, type Material, type Object3D, type Texture } from "three";
 
 export interface AssetMaterialSlotsDef {
@@ -85,6 +86,7 @@ export function applyMaterialSlotOverrides(
       return transform(override ? withBakedOcclusion(override, material) : material);
     });
     object.material = Array.isArray(object.material) || resolved.length > 1 ? resolved : resolved[0]!;
+    refreshMeshCastShadow(object);
   });
 }
 

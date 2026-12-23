@@ -7,6 +7,7 @@ import { readRenderableMeshComponent, readTransformComponent } from "@engine/sce
 import type { LayoutCharacter, LayoutPlacement, Vec3 } from "@engine/scene/layout";
 import { readRotation, readScale } from "@engine/scene/transform";
 import { isRenderableMesh } from "./materials";
+import { setMeshCastShadow } from "./shadowCasting";
 import { applyEulerDegrees, composePlacementMatrix, composeTransformMatrix } from "./transforms";
 
 const HIDDEN_INSTANCE_MATRIX = new Matrix4().makeScale(0, 0, 0);
@@ -98,7 +99,7 @@ export function createInstancedModelGroup(
     // three.js culls by the sphere around every instance, computed on first use.
     // Whoever moves an instance afterwards must reset or recompute `boundingSphere`.
     instanced.frustumCulled = true;
-    instanced.castShadow = castShadow;
+    setMeshCastShadow(instanced, castShadow);
     instanced.receiveShadow = receiveShadow;
     instanced.userData.assetId = assetId;
     instanced.userData.sourceMatrix = object.matrixWorld.clone();
@@ -212,7 +213,7 @@ export function createPackedInstancedModelGroup(options: CreatePackedInstancedMo
     const instanced = new InstancedMesh(object.geometry, object.material, count);
     instanced.name = `${assetId}-${object.name || "mesh"}`;
     instanced.frustumCulled = false;
-    instanced.castShadow = castShadow;
+    setMeshCastShadow(instanced, castShadow);
     instanced.receiveShadow = receiveShadow;
     instanced.userData.assetId = assetId;
     instanced.userData.sourceMatrix = object.matrixWorld.clone();

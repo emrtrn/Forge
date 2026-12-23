@@ -9,6 +9,7 @@ import { PuddleWaterController } from "./puddleWaterController";
 import { PUDDLE_WIND_NORMAL } from "@engine/scene/puddleWater";
 import { lakeQuality } from "@engine/perf/lakeQuality";
 import { WaterReflectionRegistry } from "@engine/render-three/waterReflectionRegistry";
+import { setMeshCastShadow } from "@engine/render-three/shadowCasting";
 import { PuddlePlanarReflections } from "@engine/render-three/puddlePlanarReflections";
 import {
   normalizeWorldPartitionSettings,
@@ -4757,7 +4758,7 @@ export class RuntimeSceneApp implements RuntimeStatsApp {
     gltf.scene.traverse((object) => {
       if (!(object instanceof Mesh)) return;
       const instanced = new InstancedMesh(object.geometry, object.material, 1);
-      instanced.castShadow = this.staticObjectsCastShadow();
+      setMeshCastShadow(instanced, this.staticObjectsCastShadow());
       instanced.receiveShadow = this.staticObjectsReceiveShadow();
       temporary.push(instanced);
       probe.add(instanced);
@@ -5766,7 +5767,7 @@ export class RuntimeSceneApp implements RuntimeStatsApp {
       if (overrideMaterial || !hasAssignedMaterialSlots(materialSlots)) {
         child.material = resolveMeshMaterialSlots(child.material, undefined, () => undefined, applyBake);
       }
-      child.castShadow = this.staticObjectsCastShadow();
+      setMeshCastShadow(child, this.staticObjectsCastShadow());
       child.receiveShadow = this.staticObjectsReceiveShadow();
     });
     if (!overrideMaterial && hasAssignedMaterialSlots(materialSlots)) {

@@ -23,6 +23,7 @@ import type {
 import type { GLTF } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { mergeGeometries, mergeVertices } from "three/examples/jsm/utils/BufferGeometryUtils.js";
 import { applyRootMotionToClip, type RootMotionClipSetting } from "@engine/render-three/rootMotion";
+import { setMeshCastShadow } from "@engine/render-three/shadowCasting";
 
 import { SceneShell, resizeSceneShellViewport } from "./SceneShell";
 import {
@@ -658,7 +659,7 @@ export function buildLandscapeSplineMeshGroup(options: {
       }
       const mesh = new Mesh(deformed, object.material);
       mesh.name = `${chain.assetId}-${object.name || `primitive-${primitiveIndex}`}-chain-${chainIndex}`;
-      mesh.castShadow = options.castShadow;
+      setMeshCastShadow(mesh, options.castShadow);
       mesh.receiveShadow = options.receiveShadow;
       mesh.userData.assetId = chain.assetId;
       mesh.userData.splineCollision = chain.collision;

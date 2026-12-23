@@ -11,6 +11,7 @@ import { validateWaterShoreWetness, type WaterShoreWetness } from "@engine/scene
 import { validateLakeGeometryFoam, type LakeGeometryFoam } from "@engine/scene/lakeFoamBake";
 import { lakeFoamSaveSteps } from "@/editor/lakeFoamSaveSteps";
 import { bakeLakeGeometryFoam, bakeRiverGeometryFoam, riverFoamSurfaceFingerprint, foamSource, foamFingerprint, wetFoamFingerprint } from "@engine/render-three/lakeFoamBake";
+import { setMeshCastShadow } from "@engine/render-three/shadowCasting";
 import { defaultLakeGeometryFoam, encodeLakeFoam } from "@engine/scene/lakeFoamBake";
 import { validateWaterContactFoam, type WaterContactFoam } from "@engine/scene/waterContactFoam";
 import { fetchTerrainActorDocument, type TerrainActorDocument } from "./terrainDocument";
@@ -4621,7 +4622,7 @@ export class SceneApp {
       if (overrideMaterial || !hasAssignedMaterialSlots(materialSlots)) {
         child.material = resolveMeshMaterialSlots(child.material, undefined, () => undefined, applyBake);
       }
-      child.castShadow = this.staticObjectsCastShadow();
+      setMeshCastShadow(child, this.staticObjectsCastShadow());
       child.receiveShadow = this.staticObjectsReceiveShadow();
     });
     if (!overrideMaterial && hasAssignedMaterialSlots(materialSlots)) {
@@ -13762,7 +13763,7 @@ export class SceneApp {
     const receiveShadow = this.staticObjectsReceiveShadow();
     for (const meshes of this.instanceMeshes.values()) {
       for (const mesh of meshes) {
-        mesh.castShadow = castShadow;
+        setMeshCastShadow(mesh, castShadow);
         mesh.receiveShadow = receiveShadow;
       }
     }
@@ -13770,7 +13771,7 @@ export class SceneApp {
       for (const object of objects) {
         object.traverse((child) => {
           if (!isRenderableMesh(child)) return;
-          child.castShadow = castShadow;
+          setMeshCastShadow(child, castShadow);
           child.receiveShadow = receiveShadow;
         });
       }

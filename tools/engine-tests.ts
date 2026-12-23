@@ -1039,6 +1039,7 @@ import { registerCapabilityCoverageTests } from "../tests/engine/capabilityCover
 import { registerSerializationDriftTests } from "../tests/engine/serializationDrift.test";
 import { registerPlacementIdentityTests } from "../tests/engine/placementIdentity.test";
 import { registerPlacementColorTests } from "../tests/engine/placementColor.test";
+import { registerShadowCastingTests } from "../tests/engine/shadowCasting.test";
 import { registerReferenceImportTests } from "../tests/engine/referenceImport.test";
 import { registerMacroReliefTests } from "../tests/engine/macroRelief.test";
 import { registerRoadProfileTests } from "../tests/engine/roadProfile.test";
@@ -1262,6 +1263,7 @@ registerCapabilityCoverageTests(check);
 registerSerializationDriftTests(check);
 registerPlacementIdentityTests(check);
 registerPlacementColorTests(check);
+registerShadowCastingTests(check);
 registerWorldRecipeTests(check);
 registerReferenceImportTests(check);
 registerWorldEnvironmentTests(check);

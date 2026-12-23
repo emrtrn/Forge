@@ -9,6 +9,7 @@ import type { GLTF } from "three/examples/jsm/loaders/GLTFLoader.js";
 import type { LayoutSplineActor, Vec3 } from "@engine/scene/layout";
 import { buildSplineCurveCache, type SplineCurveCache } from "@engine/scene/splineCurve";
 import { getSplineTransformAtDistance, type SplineFrame } from "@engine/scene/splineFrame";
+import { setMeshCastShadow } from "./shadowCasting";
 import {
   resolveSplineDeformMeshGenerator,
   type ForgeSplineDeformMeshGeneratorDef,
@@ -89,7 +90,7 @@ export function buildSplineDeformMeshGroup(options: {
     const mesh = new Mesh(geometry, shared ? sharedClone(template.material, shared) : cloneMaterial(template.material));
     mesh.userData.splineGeneratedGeometry = true;
     if (shared) mesh.userData.splineSharedMaterial = true;
-    mesh.castShadow = options.castShadow;
+    setMeshCastShadow(mesh, options.castShadow);
     mesh.receiveShadow = options.receiveShadow;
     mesh.raycast = () => {};
     group.add(mesh);
